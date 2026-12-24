@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#10153b" />
+    <title>Christmas Havoc — The Cursed Christmas v0.8.1 • Vigu Studio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="assets/images/menu/favicon.png" />
+  </head>
+  <body>
+    <!-- O cenário fica em um canvas separado para evitar repintar a vila a cada quadro. -->
+    <main id="app">
+      <div id="stage">
+        <canvas id="backdrop" width="1280" height="720" aria-hidden="true"></canvas>
+        <canvas
+          id="world"
+          width="1280"
+          height="720"
+          aria-label="Vila natalina e campo de jogo"
+        ></canvas>
+        <div id="hud" hidden>
+          <div class="hud-top">
+            <div class="plate hearts" id="hearts" aria-label="Vidas"></div>
+            <div class="plate center">
+              <b>
+                <span id="bossname">NOEL</span>
+                <span id="noel">00/25</span>
+              </b>
+              <small id="act"></small>
+            </div>
+            <div class="plate deliveries">
+              <b>
+                ENTREGAS
+                <span id="deliveries">0/25</span>
+              </b>
+              <div id="boxes" role="img" aria-label="0 de 25 entregas"></div>
+            </div>
+            <button id="pause" class="small" aria-label="Pausar">Ⅱ</button>
+          </div>
+          <div id="buffs" aria-label="Melhorias ativas"></div>
+          <div class="hud-bottom">
+            <div class="plate ammo">
+              <b id="ammo"></b>
+              <small id="weapon"></small>
+              <div class="meter"><i id="reloadbar"></i></div>
+            </div>
+            <div id="status" role="status"></div>
+          </div>
+        </div>
+        <div id="overlay" class="overlay" aria-live="polite"></div>
+      </div>
+      <!-- Os botões têm seus próprios ponteiros e podem ser usados enquanto outro dedo mira. -->
+      <div id="touch" hidden>
+        <div>
+          <button data-dodge="-1" aria-label="Esquivar esquerda">←</button>
+          <button data-dodge="1" aria-label="Esquivar direita">→</button>
+        </div>
+        <button id="touchreload" aria-label="Recarregar">
+          ↻
+          <span>Recarga</span>
+        </button>
+      </div>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>

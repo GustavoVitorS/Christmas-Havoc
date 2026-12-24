@@ -1,0 +1,7353 @@
+[
+ {
+  "id": "P001",
+  "name": "Logo principal",
+  "catalogPath": "assets/images/menu/logo.png",
+  "catalogSize": [
+   1024,
+   512
+  ],
+  "catalogPivot": "(512,256) px.",
+  "representation": "supplied",
+  "source": "src/main.js",
+  "symbol": "logo.png",
+  "regions": [
+   {
+    "key": "logo",
+    "path": "assets/images/menu/logo.png",
+    "size": [
+     1024,
+     512
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       1024,
+       512
+      ],
+      "occupied": [
+       46,
+       40,
+       981,
+       472
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "static",
+  "notes": ""
+ },
+ {
+  "id": "P002",
+  "name": "Fundo limpo do menu",
+  "catalogPath": "assets/images/lot-01/menu.png",
+  "catalogSize": [
+   1280,
+   720
+  ],
+  "catalogPivot": "(0,0) px.",
+  "representation": "supplied",
+  "source": "src/views/hd.js",
+  "symbol": "background(",
+  "regions": [
+   {
+    "key": "menu",
+    "path": "assets/images/lot-01/menu.png",
+    "size": [
+     1280,
+     720
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": false,
+    "pivot": [
+     0.0,
+     0.0
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       1280,
+       720
+      ],
+      "occupied": [
+       0,
+       0,
+       1280,
+       720
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "static",
+  "notes": ""
+ },
+ {
+  "id": "P003",
+  "name": "Brum no menu, personagem isolado",
+  "catalogPath": "assets/images/menu/brum-lookout.png",
+  "catalogSize": [
+   384,
+   512
+  ],
+  "catalogPivot": "(192,480) px.",
+  "representation": "supplied",
+  "source": "src/views/hd.js",
+  "symbol": "draw(",
+  "regions": [
+   {
+    "key": "brum-lookout",
+    "path": "assets/images/menu/brum-lookout.png",
+    "size": [
+     384,
+     512
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.9375
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       384,
+       512
+      ],
+      "occupied": [
+       5,
+       20,
+       375,
+       480
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "static",
+  "notes": ""
+ },
+ {
+  "id": "P004",
+  "name": "Brum — respiração e gorro no menu",
+  "catalogPath": "assets/images/menu/brum-idle.png",
+  "catalogSize": [
+   1536,
+   1024
+  ],
+  "catalogPivot": "(192,480) px por célula.",
+  "representation": "supplied",
+  "source": "src/views/hd.js",
+  "symbol": "draw(",
+  "regions": [
+   {
+    "key": "brum-idle",
+    "path": "assets/images/menu/brum-idle.png",
+    "size": [
+     1536,
+     1024
+    ],
+    "grid": [
+     4,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.9375
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       384,
+       512
+      ],
+      "occupied": [
+       5,
+       20,
+       375,
+       480
+      ]
+     },
+     {
+      "index": 1,
+      "rect": [
+       384,
+       0,
+       384,
+       512
+      ],
+      "occupied": [
+       61,
+       67,
+       336,
+       480
+      ]
+     },
+     {
+      "index": 2,
+      "rect": [
+       768,
+       0,
+       384,
+       512
+      ],
+      "occupied": [
+       61,
+       67,
+       337,
+       480
+      ]
+     },
+     {
+      "index": 3,
+      "rect": [
+       1152,
+       0,
+       384,
+       512
+      ],
+      "occupied": [
+       61,
+       65,
+       337,
+       480
+      ]
+     },
+     {
+      "index": 4,
+      "rect": [
+       0,
+       512,
+       384,
+       512
+      ],
+      "occupied": [
+       60,
+       67,
+       337,
+       480
+      ]
+     },
+     {
+      "index": 5,
+      "rect": [
+       384,
+       512,
+       384,
+       512
+      ],
+      "occupied": [
+       61,
+       67,
+       336,
+       480
+      ]
+     },
+     {
+      "index": 6,
+      "rect": [
+       768,
+       512,
+       384,
+       512
+      ],
+      "occupied": [
+       61,
+       67,
+       336,
+       480
+      ]
+     },
+     {
+      "index": 7,
+      "rect": [
+       1152,
+       512,
+       384,
+       512
+      ],
+      "occupied": [
+       61,
+       67,
+       336,
+       480
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "8 quadros, loop a 6–8 FPS; movimento reduzido usa F01.",
+  "notes": ""
+ },
+ {
+  "id": "P005",
+  "name": "Ícone do jogo / favicon",
+  "catalogPath": "assets/images/menu/favicon.png",
+  "catalogSize": [
+   128,
+   128
+  ],
+  "catalogPivot": "(64,64) px.",
+  "representation": "supplied",
+  "source": "index.html",
+  "symbol": "favicon.png",
+  "regions": [
+   {
+    "key": "favicon",
+    "path": "assets/images/menu/favicon.png",
+    "size": [
+     128,
+     128
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       128,
+       128
+      ],
+      "occupied": [
+       6,
+       8,
+       122,
+       124
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "static",
+  "notes": ""
+ },
+ {
+  "id": "P006",
+  "name": "Céu noturno",
+  "catalogPath": "assets/images/lot-02/sky.png",
+  "catalogSize": [
+   1280,
+   720
+  ],
+  "catalogPivot": "(0,0) px.",
+  "representation": "supplied",
+  "source": "src/views/hd.js",
+  "symbol": "background(",
+  "regions": [
+   {
+    "key": "sky",
+    "path": "assets/images/lot-02/sky.png",
+    "size": [
+     1280,
+     720
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": false,
+    "pivot": [
+     0.0,
+     0.0
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       1280,
+       720
+      ],
+      "occupied": [
+       0,
+       0,
+       1280,
+       720
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "static",
+  "notes": ""
+ },
+ {
+  "id": "P007",
+  "name": "Lua cheia",
+  "catalogPath": "assets/images/lot-06/moon.png",
+  "catalogSize": [
+   256,
+   256
+  ],
+  "catalogPivot": "(128,128) px.",
+  "representation": "atlas",
+  "source": "src/views/hd.js",
+  "symbol": "background(",
+  "regions": [
+   {
+    "key": "items",
+    "path": "assets/atlas/items.png",
+    "size": [
+     640,
+     640
+    ],
+    "grid": [
+     4,
+     4
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 6,
+      "rect": [
+       320,
+       160,
+       160,
+       160
+      ],
+      "occupied": [
+       0,
+       1,
+       160,
+       159
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "static",
+  "notes": ""
+ },
+ {
+  "id": "P008",
+  "name": "Vila distante e colinas",
+  "catalogPath": "assets/images/lot-03/village.png",
+  "catalogSize": [
+   1280,
+   720
+  ],
+  "catalogPivot": "(0,0) px.",
+  "representation": "supplied",
+  "source": "src/views/hd.js",
+  "symbol": "background(",
+  "regions": [
+   {
+    "key": "village",
+    "path": "assets/images/lot-03/village.png",
+    "size": [
+     1280,
+     720
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": true,
+    "pivot": [
+     0.0,
+     0.0
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       1280,
+       720
+      ],
+      "occupied": [
+       0,
+       365,
+       1280,
+       720
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "static",
+  "notes": ""
+ },
+ {
+  "id": "P009",
+  "name": "Pinheiros e floresta",
+  "catalogPath": "assets/images/lot-03/pines.png",
+  "catalogSize": [
+   1280,
+   720
+  ],
+  "catalogPivot": "(0,0) px.",
+  "representation": "supplied",
+  "source": "src/views/hd.js",
+  "symbol": "background(",
+  "regions": [
+   {
+    "key": "pines",
+    "path": "assets/images/lot-03/pines.png",
+    "size": [
+     1280,
+     720
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": true,
+    "pivot": [
+     0.0,
+     0.0
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       1280,
+       720
+      ],
+      "occupied": [
+       0,
+       432,
+       1280,
+       720
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "static",
+  "notes": ""
+ },
+ {
+  "id": "P010",
+  "name": "Chalé vinho frontal",
+  "catalogPath": "assets/images/lot-04/red-house.png",
+  "catalogSize": [
+   384,
+   320
+  ],
+  "catalogPivot": "(192,320) px.",
+  "representation": "supplied",
+  "source": "src/views/hd.js",
+  "symbol": "background(",
+  "regions": [
+   {
+    "key": "red-house",
+    "path": "assets/images/lot-04/red-house.png",
+    "size": [
+     384,
+     320
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     1.0
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       384,
+       320
+      ],
+      "occupied": [
+       6,
+       11,
+       379,
+       320
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "static",
+  "notes": ""
+ },
+ {
+  "id": "P011",
+  "name": "Chalé de madeira frontal",
+  "catalogPath": "assets/images/lot-04/wood-house.png",
+  "catalogSize": [
+   384,
+   320
+  ],
+  "catalogPivot": "(192,320) px.",
+  "representation": "supplied",
+  "source": "src/views/hd.js",
+  "symbol": "background(",
+  "regions": [
+   {
+    "key": "wood-house",
+    "path": "assets/images/lot-04/wood-house.png",
+    "size": [
+     384,
+     320
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     1.0
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       384,
+       320
+      ],
+      "occupied": [
+       6,
+       10,
+       378,
+       320
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "static",
+  "notes": ""
+ },
+ {
+  "id": "P012",
+  "name": "Chalé verde frontal",
+  "catalogPath": "assets/images/lot-04/green-house.png",
+  "catalogSize": [
+   384,
+   320
+  ],
+  "catalogPivot": "(192,320) px.",
+  "representation": "supplied",
+  "source": "src/views/hd.js",
+  "symbol": "background(",
+  "regions": [
+   {
+    "key": "green-house",
+    "path": "assets/images/lot-04/green-house.png",
+    "size": [
+     384,
+     320
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     1.0
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       384,
+       320
+      ],
+      "occupied": [
+       6,
+       9,
+       378,
+       320
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "static",
+  "notes": ""
+ },
+ {
+  "id": "P013",
+  "name": "Chaminé funcional",
+  "catalogPath": "assets/images/lot-05/chimney.png",
+  "catalogSize": [
+   160,
+   192
+  ],
+  "catalogPivot": "(80,24) px.",
+  "representation": "supplied",
+  "source": "src/views/hd.js",
+  "symbol": "background(",
+  "regions": [
+   {
+    "key": "chimney",
+    "path": "assets/images/lot-05/chimney.png",
+    "size": [
+     160,
+     192
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.125
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       160,
+       192
+      ],
+      "occupied": [
+       4,
+       3,
+       156,
+       192
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "static",
+  "notes": ""
+ },
+ {
+  "id": "P014",
+  "name": "Faixa de neve do primeiro plano",
+  "catalogPath": "assets/images/environment/foreground-snow.png",
+  "catalogSize": [
+   1280,
+   128
+  ],
+  "catalogPivot": "(0,128) px.",
+  "representation": "supplied",
+  "source": "src/views/hd.js",
+  "symbol": "background(",
+  "regions": [
+   {
+    "key": "foreground-snow",
+    "path": "assets/images/environment/foreground-snow.png",
+    "size": [
+     1280,
+     128
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": true,
+    "pivot": [
+     0.0,
+     1.0
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       1280,
+       128
+      ],
+      "occupied": [
+       0,
+       100,
+       1280,
+       128
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "static",
+  "notes": ""
+ },
+ {
+  "id": "P015",
+  "name": "Aurora do quarto e quinto atos",
+  "catalogPath": "assets/images/environment/aurora.png",
+  "catalogSize": [
+   1280,
+   300
+  ],
+  "catalogPivot": "(0,0) px.",
+  "representation": "supplied",
+  "source": "src/views/hd.js",
+  "symbol": "background(",
+  "regions": [
+   {
+    "key": "aurora",
+    "path": "assets/images/environment/aurora.png",
+    "size": [
+     1280,
+     300
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": true,
+    "pivot": [
+     0.0,
+     0.0
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       1280,
+       300
+      ],
+      "occupied": [
+       51,
+       67,
+       1235,
+       221
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "static",
+  "notes": ""
+ },
+ {
+  "id": "P016",
+  "name": "Extensão decorativa superior para portrait",
+  "catalogPath": "assets/images/environment/sky-extension.png",
+  "catalogSize": [
+   720,
+   1280
+  ],
+  "catalogPivot": "(360,640) px.",
+  "representation": "supplied",
+  "source": "src/views/hd.js",
+  "symbol": "background(",
+  "regions": [
+   {
+    "key": "sky-extension",
+    "path": "assets/images/environment/sky-extension.png",
+    "size": [
+     720,
+     1280
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       720,
+       1280
+      ],
+      "occupied": [
+       0,
+       0,
+       720,
+       1280
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "static",
+  "notes": ""
+ },
+ {
+  "id": "P017",
+  "name": "Extensão decorativa inferior para portrait",
+  "catalogPath": "assets/images/environment/snow-extension.png",
+  "catalogSize": [
+   720,
+   512
+  ],
+  "catalogPivot": "(360,512) px.",
+  "representation": "supplied",
+  "source": "src/views/hd.js",
+  "symbol": "background(",
+  "regions": [
+   {
+    "key": "snow-extension",
+    "path": "assets/images/environment/snow-extension.png",
+    "size": [
+     720,
+     512
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     1.0
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       720,
+       512
+      ],
+      "occupied": [
+       0,
+       139,
+       720,
+       512
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "static",
+  "notes": ""
+ },
+ {
+  "id": "P018",
+  "name": "Brum — modelo narrativo",
+  "catalogPath": "assets/images/characters/brum.png",
+  "catalogSize": [
+   384,
+   512
+  ],
+  "catalogPivot": "(192,480) px.",
+  "representation": "supplied",
+  "source": "style.css",
+  "symbol": "brum.png",
+  "regions": [
+   {
+    "key": "brum",
+    "path": "assets/images/characters/brum.png",
+    "size": [
+     384,
+     512
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.9375
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       384,
+       512
+      ],
+      "occupied": [
+       94,
+       67,
+       332,
+       480
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "static",
+  "notes": ""
+ },
+ {
+  "id": "P019",
+  "name": "Verdadeiro Papai Noel — modelo narrativo",
+  "catalogPath": "assets/images/characters/true-noel.png",
+  "catalogSize": [
+   384,
+   512
+  ],
+  "catalogPivot": "(192,480) px.",
+  "representation": "supplied",
+  "source": "style.css",
+  "symbol": "true-noel.png",
+  "regions": [
+   {
+    "key": "true-noel",
+    "path": "assets/images/characters/true-noel.png",
+    "size": [
+     384,
+     512
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.9375
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       384,
+       512
+      ],
+      "occupied": [
+       93,
+       67,
+       332,
+       480
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "static",
+  "notes": ""
+ },
+ {
+  "id": "P020",
+  "name": "Falso Noel disfarçado — pose base",
+  "catalogPath": "assets/images/lot-08/noel.png",
+  "catalogSize": [
+   256,
+   256
+  ],
+  "catalogPivot": "(128,230) px.",
+  "representation": "supplied",
+  "source": "src/views/hd.js",
+  "symbol": "team(",
+  "regions": [
+   {
+    "key": "noel",
+    "path": "assets/images/lot-08/noel.png",
+    "size": [
+     256,
+     256
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.8984375
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       96,
+       103,
+       194,
+       254
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "static",
+  "notes": ""
+ },
+ {
+  "id": "P021",
+  "name": "Falso Noel — pose de soltar presente",
+  "catalogPath": "assets/images/lot-08/drop.png",
+  "catalogSize": [
+   256,
+   256
+  ],
+  "catalogPivot": "(128,230) px.",
+  "representation": "supplied",
+  "source": "src/views/hd.js",
+  "symbol": "team(",
+  "regions": [
+   {
+    "key": "drop",
+    "path": "assets/images/lot-08/drop.png",
+    "size": [
+     256,
+     256
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.8984375
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       95,
+       103,
+       194,
+       254
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "static",
+  "notes": ""
+ },
+ {
+  "id": "P022",
+  "name": "Falso Noel — pose de mira/reação",
+  "catalogPath": "assets/images/lot-08/angry.png",
+  "catalogSize": [
+   256,
+   256
+  ],
+  "catalogPivot": "(128,230) px.",
+  "representation": "supplied",
+  "source": "src/views/hd.js",
+  "symbol": "team(",
+  "regions": [
+   {
+    "key": "angry",
+    "path": "assets/images/lot-08/angry.png",
+    "size": [
+     256,
+     256
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.8984375
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       96,
+       103,
+       194,
+       254
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "static",
+  "notes": ""
+ },
+ {
+  "id": "P023",
+  "name": "Falso Noel — pose de arremesso hostil",
+  "catalogPath": "assets/images/lot-08/throw.png",
+  "catalogSize": [
+   256,
+   256
+  ],
+  "catalogPivot": "(128,230) px.",
+  "representation": "supplied",
+  "source": "src/views/hd.js",
+  "symbol": "team(",
+  "regions": [
+   {
+    "key": "throw",
+    "path": "assets/images/lot-08/throw.png",
+    "size": [
+     256,
+     256
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.8984375
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       96,
+       103,
+       217,
+       254
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "static",
+  "notes": ""
+ },
+ {
+  "id": "P024",
+  "name": "Falso Noel — pose de dano",
+  "catalogPath": "assets/images/lot-08/stunned.png",
+  "catalogSize": [
+   256,
+   256
+  ],
+  "catalogPivot": "(128,230) px.",
+  "representation": "supplied",
+  "source": "src/views/hd.js",
+  "symbol": "team(",
+  "regions": [
+   {
+    "key": "stunned",
+    "path": "assets/images/lot-08/stunned.png",
+    "size": [
+     256,
+     256
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.8984375
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       96,
+       100,
+       194,
+       254
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "static",
+  "notes": ""
+ },
+ {
+  "id": "P025",
+  "name": "Impostor revelado — pose base",
+  "catalogPath": "assets/images/characters/impostor.png",
+  "catalogSize": [
+   256,
+   256
+  ],
+  "catalogPivot": "(128,230) px.",
+  "representation": "supplied",
+  "source": "src/views/hd.js",
+  "symbol": "team(",
+  "regions": [
+   {
+    "key": "impostor",
+    "path": "assets/images/characters/impostor.png",
+    "size": [
+     256,
+     256
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.8984375
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       96,
+       103,
+       194,
+       254
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "static",
+  "notes": ""
+ },
+ {
+  "id": "P026",
+  "name": "Noel — idle",
+  "catalogPath": "assets/images/characters/noel-idle.png",
+  "catalogSize": [
+   1024,
+   512
+  ],
+  "catalogPivot": "(128,230) px por célula.",
+  "representation": "supplied",
+  "source": "src/views/hd.js",
+  "symbol": "team(",
+  "regions": [
+   {
+    "key": "noel-idle",
+    "path": "assets/images/characters/noel-idle.png",
+    "size": [
+     1024,
+     512
+    ],
+    "grid": [
+     4,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.8984375
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       96,
+       103,
+       193,
+       254
+      ]
+     },
+     {
+      "index": 1,
+      "rect": [
+       256,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       97,
+       103,
+       193,
+       254
+      ]
+     },
+     {
+      "index": 2,
+      "rect": [
+       512,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       97,
+       101,
+       193,
+       254
+      ]
+     },
+     {
+      "index": 3,
+      "rect": [
+       768,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       97,
+       101,
+       193,
+       254
+      ]
+     },
+     {
+      "index": 4,
+      "rect": [
+       0,
+       256,
+       256,
+       256
+      ],
+      "occupied": [
+       96,
+       103,
+       193,
+       254
+      ]
+     },
+     {
+      "index": 5,
+      "rect": [
+       256,
+       256,
+       256,
+       256
+      ],
+      "occupied": [
+       97,
+       103,
+       193,
+       254
+      ]
+     },
+     {
+      "index": 6,
+      "rect": [
+       512,
+       256,
+       256,
+       256
+      ],
+      "occupied": [
+       97,
+       103,
+       193,
+       254
+      ]
+     },
+     {
+      "index": 7,
+      "rect": [
+       768,
+       256,
+       256,
+       256
+      ],
+      "occupied": [
+       97,
+       103,
+       193,
+       254
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "loop 8 FPS.",
+  "notes": ""
+ },
+ {
+  "id": "P027",
+  "name": "Noel — drop",
+  "catalogPath": "assets/images/characters/noel-drop.png",
+  "catalogSize": [
+   1024,
+   512
+  ],
+  "catalogPivot": "(128,230) px por célula.",
+  "representation": "supplied",
+  "source": "src/views/hd.js",
+  "symbol": "team(",
+  "regions": [
+   {
+    "key": "noel-drop",
+    "path": "assets/images/characters/noel-drop.png",
+    "size": [
+     1024,
+     512
+    ],
+    "grid": [
+     4,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.8984375
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       93,
+       103,
+       194,
+       254
+      ]
+     },
+     {
+      "index": 1,
+      "rect": [
+       256,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       83,
+       103,
+       194,
+       254
+      ]
+     },
+     {
+      "index": 2,
+      "rect": [
+       512,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       93,
+       103,
+       194,
+       254
+      ]
+     },
+     {
+      "index": 3,
+      "rect": [
+       768,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       87,
+       103,
+       194,
+       254
+      ]
+     },
+     {
+      "index": 4,
+      "rect": [
+       0,
+       256,
+       256,
+       256
+      ],
+      "occupied": [
+       89,
+       103,
+       194,
+       254
+      ]
+     },
+     {
+      "index": 5,
+      "rect": [
+       256,
+       256,
+       256,
+       256
+      ],
+      "occupied": [
+       85,
+       103,
+       194,
+       254
+      ]
+     },
+     {
+      "index": 6,
+      "rect": [
+       512,
+       256,
+       256,
+       256
+      ],
+      "occupied": [
+       93,
+       103,
+       194,
+       254
+      ]
+     },
+     {
+      "index": 7,
+      "rect": [
+       768,
+       256,
+       256,
+       256
+      ],
+      "occupied": [
+       93,
+       103,
+       194,
+       254
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "execução única de cerca de 0,45 s, sincronizar liberação com evento drop.",
+  "notes": ""
+ },
+ {
+  "id": "P028",
+  "name": "Noel — hit",
+  "catalogPath": "assets/images/characters/noel-hit.png",
+  "catalogSize": [
+   768,
+   512
+  ],
+  "catalogPivot": "(128,230) px por célula.",
+  "representation": "supplied",
+  "source": "src/views/hd.js",
+  "symbol": "team(",
+  "regions": [
+   {
+    "key": "noel-hit",
+    "path": "assets/images/characters/noel-hit.png",
+    "size": [
+     768,
+     512
+    ],
+    "grid": [
+     3,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.8984375
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       100,
+       104,
+       194,
+       254
+      ]
+     },
+     {
+      "index": 1,
+      "rect": [
+       256,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       100,
+       104,
+       194,
+       254
+      ]
+     },
+     {
+      "index": 2,
+      "rect": [
+       512,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       100,
+       105,
+       194,
+       254
+      ]
+     },
+     {
+      "index": 3,
+      "rect": [
+       0,
+       256,
+       256,
+       256
+      ],
+      "occupied": [
+       100,
+       105,
+       194,
+       254
+      ]
+     },
+     {
+      "index": 4,
+      "rect": [
+       256,
+       256,
+       256,
+       256
+      ],
+      "occupied": [
+       100,
+       105,
+       194,
+       254
+      ]
+     },
+     {
+      "index": 5,
+      "rect": [
+       512,
+       256,
+       256,
+       256
+      ],
+      "occupied": [
+       100,
+       104,
+       194,
+       254
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "execução única de 0,20 s; sem atraso no combate.",
+  "notes": ""
+ },
+ {
+  "id": "P029",
+  "name": "Noel — aim-throw",
+  "catalogPath": "assets/images/characters/noel-aim-throw.png",
+  "catalogSize": [
+   1024,
+   512
+  ],
+  "catalogPivot": "(128,230) px por célula.",
+  "representation": "supplied",
+  "source": "src/views/hd.js",
+  "symbol": "team(",
+  "regions": [
+   {
+    "key": "noel-aim-throw",
+    "path": "assets/images/characters/noel-aim-throw.png",
+    "size": [
+     1024,
+     512
+    ],
+    "grid": [
+     4,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.8984375
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       96,
+       103,
+       194,
+       254
+      ]
+     },
+     {
+      "index": 1,
+      "rect": [
+       256,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       97,
+       103,
+       194,
+       254
+      ]
+     },
+     {
+      "index": 2,
+      "rect": [
+       512,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       96,
+       103,
+       193,
+       254
+      ]
+     },
+     {
+      "index": 3,
+      "rect": [
+       768,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       97,
+       103,
+       194,
+       254
+      ]
+     },
+     {
+      "index": 4,
+      "rect": [
+       0,
+       256,
+       256,
+       256
+      ],
+      "occupied": [
+       96,
+       103,
+       194,
+       254
+      ]
+     },
+     {
+      "index": 5,
+      "rect": [
+       256,
+       256,
+       256,
+       256
+      ],
+      "occupied": [
+       97,
+       103,
+       210,
+       254
+      ]
+     },
+     {
+      "index": 6,
+      "rect": [
+       512,
+       256,
+       256,
+       256
+      ],
+      "occupied": [
+       96,
+       103,
+       195,
+       254
+      ]
+     },
+     {
+      "index": 7,
+      "rect": [
+       768,
+       256,
+       256,
+       256
+      ],
+      "occupied": [
+       97,
+       103,
+       194,
+       254
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "execução única; F01–F05 nos 21 ticks de preparação; F06 quando alvo trava; F07–F08 recuperação visual.",
+  "notes": ""
+ },
+ {
+  "id": "P030",
+  "name": "Noel — defeated",
+  "catalogPath": "assets/images/characters/noel-defeated.png",
+  "catalogSize": [
+   1024,
+   512
+  ],
+  "catalogPivot": "(128,230) px por célula.",
+  "representation": "supplied",
+  "source": "src/views/hd.js",
+  "symbol": "draw(",
+  "regions": [
+   {
+    "key": "noel-defeated",
+    "path": "assets/images/characters/noel-defeated.png",
+    "size": [
+     1024,
+     512
+    ],
+    "grid": [
+     4,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.8984375
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       95,
+       103,
+       194,
+       254
+      ]
+     },
+     {
+      "index": 1,
+      "rect": [
+       256,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       96,
+       104,
+       194,
+       254
+      ]
+     },
+     {
+      "index": 2,
+      "rect": [
+       512,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       96,
+       106,
+       194,
+       254
+      ]
+     },
+     {
+      "index": 3,
+      "rect": [
+       768,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       95,
+       109,
+       194,
+       254
+      ]
+     },
+     {
+      "index": 4,
+      "rect": [
+       0,
+       256,
+       256,
+       256
+      ],
+      "occupied": [
+       95,
+       109,
+       194,
+       254
+      ]
+     },
+     {
+      "index": 5,
+      "rect": [
+       256,
+       256,
+       256,
+       256
+      ],
+      "occupied": [
+       92,
+       107,
+       198,
+       254
+      ]
+     },
+     {
+      "index": 6,
+      "rect": [
+       512,
+       256,
+       256,
+       256
+      ],
+      "occupied": [
+       104,
+       121,
+       189,
+       248
+      ]
+     },
+     {
+      "index": 7,
+      "rect": [
+       768,
+       256,
+       256,
+       256
+      ],
+      "occupied": [
+       134,
+       171,
+       148,
+       186
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "execução única visual; não altera instante de retorno nem bloqueia os contra-ataques pendentes.",
+  "notes": ""
+ },
+ {
+  "id": "P031",
+  "name": "Impostor — idle",
+  "catalogPath": "assets/images/characters/impostor-idle.png",
+  "catalogSize": [
+   1024,
+   512
+  ],
+  "catalogPivot": "(128,230) px por célula.",
+  "representation": "supplied",
+  "source": "src/views/hd.js",
+  "symbol": "team(",
+  "regions": [
+   {
+    "key": "impostor-idle",
+    "path": "assets/images/characters/impostor-idle.png",
+    "size": [
+     1024,
+     512
+    ],
+    "grid": [
+     4,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.8984375
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       94,
+       102,
+       193,
+       254
+      ]
+     },
+     {
+      "index": 1,
+      "rect": [
+       256,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       94,
+       101,
+       193,
+       254
+      ]
+     },
+     {
+      "index": 2,
+      "rect": [
+       512,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       94,
+       101,
+       193,
+       254
+      ]
+     },
+     {
+      "index": 3,
+      "rect": [
+       768,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       94,
+       101,
+       193,
+       254
+      ]
+     },
+     {
+      "index": 4,
+      "rect": [
+       0,
+       256,
+       256,
+       256
+      ],
+      "occupied": [
+       94,
+       104,
+       193,
+       254
+      ]
+     },
+     {
+      "index": 5,
+      "rect": [
+       256,
+       256,
+       256,
+       256
+      ],
+      "occupied": [
+       94,
+       104,
+       193,
+       254
+      ]
+     },
+     {
+      "index": 6,
+      "rect": [
+       512,
+       256,
+       256,
+       256
+      ],
+      "occupied": [
+       94,
+       104,
+       193,
+       254
+      ]
+     },
+     {
+      "index": 7,
+      "rect": [
+       768,
+       256,
+       256,
+       256
+      ],
+      "occupied": [
+       94,
+       104,
+       193,
+       254
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "loop 8 FPS.",
+  "notes": ""
+ },
+ {
+  "id": "P032",
+  "name": "Impostor — drop",
+  "catalogPath": "assets/images/characters/impostor-drop.png",
+  "catalogSize": [
+   1024,
+   512
+  ],
+  "catalogPivot": "(128,230) px por célula.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "team(",
+  "regions": [
+   {
+    "key": "monster",
+    "path": "assets/atlas/monster.png",
+    "size": [
+     768,
+     512
+    ],
+    "grid": [
+     4,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       192,
+       256
+      ],
+      "occupied": [
+       0,
+       0,
+       191,
+       256
+      ]
+     },
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       192,
+       256
+      ],
+      "occupied": [
+       0,
+       0,
+       191,
+       256
+      ]
+     },
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       192,
+       256
+      ],
+      "occupied": [
+       0,
+       0,
+       191,
+       256
+      ]
+     },
+     {
+      "index": 1,
+      "rect": [
+       192,
+       0,
+       192,
+       256
+      ],
+      "occupied": [
+       1,
+       0,
+       191,
+       256
+      ]
+     },
+     {
+      "index": 1,
+      "rect": [
+       192,
+       0,
+       192,
+       256
+      ],
+      "occupied": [
+       1,
+       0,
+       191,
+       256
+      ]
+     },
+     {
+      "index": 6,
+      "rect": [
+       384,
+       256,
+       192,
+       256
+      ],
+      "occupied": [
+       8,
+       0,
+       184,
+       256
+      ]
+     }
+    ]
+   },
+   {
+    "key": "impostor",
+    "path": "assets/images/characters/impostor.png",
+    "size": [
+     256,
+     256
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       96,
+       103,
+       194,
+       254
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "27 ticks including pre-roll, release F06",
+  "notes": "Shared poses with anchored transitions. Neutral endpoint uses the supplied model. Defeat uses a detached echo."
+ },
+ {
+  "id": "P033",
+  "name": "Impostor — hit",
+  "catalogPath": "assets/images/characters/impostor-hit.png",
+  "catalogSize": [
+   768,
+   512
+  ],
+  "catalogPivot": "(128,230) px por célula.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "team(",
+  "regions": [
+   {
+    "key": "monster",
+    "path": "assets/atlas/monster.png",
+    "size": [
+     768,
+     512
+    ],
+    "grid": [
+     4,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 2,
+      "rect": [
+       384,
+       0,
+       192,
+       256
+      ],
+      "occupied": [
+       0,
+       1,
+       192,
+       255
+      ]
+     },
+     {
+      "index": 2,
+      "rect": [
+       384,
+       0,
+       192,
+       256
+      ],
+      "occupied": [
+       0,
+       1,
+       192,
+       255
+      ]
+     },
+     {
+      "index": 2,
+      "rect": [
+       384,
+       0,
+       192,
+       256
+      ],
+      "occupied": [
+       0,
+       1,
+       192,
+       255
+      ]
+     },
+     {
+      "index": 6,
+      "rect": [
+       384,
+       256,
+       192,
+       256
+      ],
+      "occupied": [
+       8,
+       0,
+       184,
+       256
+      ]
+     }
+    ]
+   },
+   {
+    "key": "impostor",
+    "path": "assets/images/characters/impostor.png",
+    "size": [
+     256,
+     256
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       96,
+       103,
+       194,
+       254
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "12 ticks, overlay on throw",
+  "notes": "Shared poses with anchored transitions. Neutral endpoint uses the supplied model. Defeat uses a detached echo."
+ },
+ {
+  "id": "P034",
+  "name": "Impostor — aim-throw",
+  "catalogPath": "assets/images/characters/impostor-aim-throw.png",
+  "catalogSize": [
+   1024,
+   512
+  ],
+  "catalogPivot": "(128,230) px por célula.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "team(",
+  "regions": [
+   {
+    "key": "monster",
+    "path": "assets/atlas/monster.png",
+    "size": [
+     768,
+     512
+    ],
+    "grid": [
+     4,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 2,
+      "rect": [
+       384,
+       0,
+       192,
+       256
+      ],
+      "occupied": [
+       0,
+       1,
+       192,
+       255
+      ]
+     },
+     {
+      "index": 3,
+      "rect": [
+       576,
+       0,
+       192,
+       256
+      ],
+      "occupied": [
+       0,
+       6,
+       192,
+       250
+      ]
+     },
+     {
+      "index": 3,
+      "rect": [
+       576,
+       0,
+       192,
+       256
+      ],
+      "occupied": [
+       0,
+       6,
+       192,
+       250
+      ]
+     },
+     {
+      "index": 4,
+      "rect": [
+       0,
+       256,
+       192,
+       256
+      ],
+      "occupied": [
+       7,
+       0,
+       185,
+       256
+      ]
+     },
+     {
+      "index": 5,
+      "rect": [
+       192,
+       256,
+       192,
+       256
+      ],
+      "occupied": [
+       0,
+       1,
+       192,
+       254
+      ]
+     },
+     {
+      "index": 6,
+      "rect": [
+       384,
+       256,
+       192,
+       256
+      ],
+      "occupied": [
+       8,
+       0,
+       184,
+       256
+      ]
+     }
+    ]
+   },
+   {
+    "key": "impostor",
+    "path": "assets/images/characters/impostor.png",
+    "size": [
+     256,
+     256
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       96,
+       103,
+       194,
+       254
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "21 ticks to lock + recovery",
+  "notes": "Shared poses with anchored transitions. Neutral endpoint uses the supplied model. Defeat uses a detached echo."
+ },
+ {
+  "id": "P035",
+  "name": "Impostor — defeated",
+  "catalogPath": "assets/images/characters/impostor-defeated.png",
+  "catalogSize": [
+   1024,
+   512
+  ],
+  "catalogPivot": "(128,230) px por célula.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "draw(",
+  "regions": [
+   {
+    "key": "monster",
+    "path": "assets/atlas/monster.png",
+    "size": [
+     768,
+     512
+    ],
+    "grid": [
+     4,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 7,
+      "rect": [
+       576,
+       256,
+       192,
+       256
+      ],
+      "occupied": [
+       10,
+       0,
+       181,
+       256
+      ]
+     }
+    ]
+   },
+   {
+    "key": "impostor",
+    "path": "assets/images/characters/impostor.png",
+    "size": [
+     256,
+     256
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       96,
+       103,
+       194,
+       254
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "24 tick fading echo + stars",
+  "notes": "Shared poses with anchored transitions. Neutral endpoint uses the supplied model. Defeat uses a detached echo."
+ },
+ {
+  "id": "P036",
+  "name": "Trenó vermelho original",
+  "catalogPath": "assets/images/lot-09/sleigh.png",
+  "catalogSize": [
+   384,
+   192
+  ],
+  "catalogPivot": "(192,96) px.",
+  "representation": "atlas",
+  "source": "src/views/hd.js",
+  "symbol": "team(",
+  "regions": [
+   {
+    "key": "flight",
+    "path": "assets/atlas/flight.png",
+    "size": [
+     640,
+     540
+    ],
+    "grid": [
+     2,
+     3
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       320,
+       180
+      ],
+      "occupied": [
+       0,
+       5,
+       320,
+       175
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "static",
+  "notes": "World seat (-12,38) relative to boss, tether (55,12) → (150,8) → (266,-2), mirrored by dir"
+ },
+ {
+  "id": "P037",
+  "name": "Trenó amaldiçoado",
+  "catalogPath": "assets/images/transport/sleigh-cursed.png",
+  "catalogSize": [
+   384,
+   192
+  ],
+  "catalogPivot": "(192,96) px.",
+  "representation": "atlas",
+  "source": "src/views/hd.js",
+  "symbol": "team(",
+  "regions": [
+   {
+    "key": "flight",
+    "path": "assets/atlas/flight.png",
+    "size": [
+     640,
+     540
+    ],
+    "grid": [
+     2,
+     3
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 1,
+      "rect": [
+       320,
+       0,
+       320,
+       180
+      ],
+      "occupied": [
+       0,
+       6,
+       320,
+       175
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "static",
+  "notes": "World seat (-12,38) relative to boss, tether (55,12) → (150,8) → (266,-2), mirrored by dir"
+ },
+ {
+  "id": "P038",
+  "name": "Rena viva — pose estendida",
+  "catalogPath": "assets/images/lot-09/deer-a.png",
+  "catalogSize": [
+   384,
+   192
+  ],
+  "catalogPivot": "(192,96) px.",
+  "representation": "atlas",
+  "source": "src/views/hd.js",
+  "symbol": "team(",
+  "regions": [
+   {
+    "key": "flight",
+    "path": "assets/atlas/flight.png",
+    "size": [
+     640,
+     540
+    ],
+    "grid": [
+     2,
+     3
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 2,
+      "rect": [
+       0,
+       180,
+       320,
+       180
+      ],
+      "occupied": [
+       0,
+       3,
+       320,
+       177
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "static",
+  "notes": ""
+ },
+ {
+  "id": "P039",
+  "name": "Rena viva — pose recolhida",
+  "catalogPath": "assets/images/lot-09/deer-b.png",
+  "catalogSize": [
+   384,
+   192
+  ],
+  "catalogPivot": "(192,96) px.",
+  "representation": "atlas",
+  "source": "src/views/hd.js",
+  "symbol": "team(",
+  "regions": [
+   {
+    "key": "flight",
+    "path": "assets/atlas/flight.png",
+    "size": [
+     640,
+     540
+    ],
+    "grid": [
+     2,
+     3
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 3,
+      "rect": [
+       320,
+       180,
+       320,
+       180
+      ],
+      "occupied": [
+       44,
+       1,
+       276,
+       180
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "static",
+  "notes": ""
+ },
+ {
+  "id": "P040",
+  "name": "Rena viva — galope aéreo",
+  "catalogPath": "assets/images/transport/deer-run.png",
+  "catalogSize": [
+   1536,
+   384
+  ],
+  "catalogPivot": "(192,96) px por célula.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "team(",
+  "regions": [
+   {
+    "key": "flight",
+    "path": "assets/atlas/flight.png",
+    "size": [
+     640,
+     540
+    ],
+    "grid": [
+     2,
+     3
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 2,
+      "rect": [
+       0,
+       180,
+       320,
+       180
+      ],
+      "occupied": [
+       0,
+       3,
+       320,
+       177
+      ]
+     },
+     {
+      "index": 3,
+      "rect": [
+       320,
+       180,
+       320,
+       180
+      ],
+      "occupied": [
+       44,
+       1,
+       276,
+       180
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "6 Hz loop",
+  "notes": ""
+ },
+ {
+  "id": "P041",
+  "name": "Rena esquelética — pose base",
+  "catalogPath": "assets/images/transport/skeleton-deer.png",
+  "catalogSize": [
+   384,
+   192
+  ],
+  "catalogPivot": "(192,96) px.",
+  "representation": "atlas",
+  "source": "src/views/hd.js",
+  "symbol": "team(",
+  "regions": [
+   {
+    "key": "flight",
+    "path": "assets/atlas/flight.png",
+    "size": [
+     640,
+     540
+    ],
+    "grid": [
+     2,
+     3
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 4,
+      "rect": [
+       0,
+       360,
+       320,
+       180
+      ],
+      "occupied": [
+       3,
+       0,
+       317,
+       180
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "static",
+  "notes": ""
+ },
+ {
+  "id": "P042",
+  "name": "Rena esquelética — galope aéreo",
+  "catalogPath": "assets/images/transport/skeleton-deer-run.png",
+  "catalogSize": [
+   1536,
+   384
+  ],
+  "catalogPivot": "(192,96) px por célula.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "team(",
+  "regions": [
+   {
+    "key": "flight",
+    "path": "assets/atlas/flight.png",
+    "size": [
+     640,
+     540
+    ],
+    "grid": [
+     2,
+     3
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 4,
+      "rect": [
+       0,
+       360,
+       320,
+       180
+      ],
+      "occupied": [
+       3,
+       0,
+       317,
+       180
+      ]
+     },
+     {
+      "index": 5,
+      "rect": [
+       320,
+       360,
+       320,
+       180
+      ],
+      "occupied": [
+       51,
+       0,
+       269,
+       180
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "6 Hz loop",
+  "notes": ""
+ },
+ {
+  "id": "P043",
+  "name": "Rena viva — freada e suspensa",
+  "catalogPath": "assets/images/transport/deer-braked.png",
+  "catalogSize": [
+   384,
+   192
+  ],
+  "catalogPivot": "(192,96) px.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "team(",
+  "regions": [
+   {
+    "key": "flight",
+    "path": "assets/atlas/flight.png",
+    "size": [
+     640,
+     540
+    ],
+    "grid": [
+     2,
+     3
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 3,
+      "rect": [
+       320,
+       180,
+       320,
+       180
+      ],
+      "occupied": [
+       44,
+       1,
+       276,
+       180
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "stall ticks, held + icy ring",
+  "notes": ""
+ },
+ {
+  "id": "P044",
+  "name": "Rena esquelética — freada e suspensa",
+  "catalogPath": "assets/images/transport/skeleton-deer-braked.png",
+  "catalogSize": [
+   384,
+   192
+  ],
+  "catalogPivot": "(192,96) px.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "team(",
+  "regions": [
+   {
+    "key": "flight",
+    "path": "assets/atlas/flight.png",
+    "size": [
+     640,
+     540
+    ],
+    "grid": [
+     2,
+     3
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 5,
+      "rect": [
+       320,
+       360,
+       320,
+       180
+      ],
+      "occupied": [
+       51,
+       0,
+       269,
+       180
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "stall ticks, held + icy ring",
+  "notes": ""
+ },
+ {
+  "id": "P045",
+  "name": "Sino mágico",
+  "catalogPath": "assets/images/lot-06/bell.png",
+  "catalogSize": [
+   256,
+   256
+  ],
+  "catalogPivot": "(128,128) px.",
+  "representation": "atlas",
+  "source": "src/views/hd.js",
+  "symbol": "team(",
+  "regions": [
+   {
+    "key": "items",
+    "path": "assets/atlas/items.png",
+    "size": [
+     640,
+     640
+    ],
+    "grid": [
+     4,
+     4
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 3,
+      "rect": [
+       480,
+       0,
+       160,
+       160
+      ],
+      "occupied": [
+       4,
+       0,
+       155,
+       160
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "static",
+  "notes": ""
+ },
+ {
+  "id": "P046",
+  "name": "Neve / Brum — pose base",
+  "catalogPath": "assets/images/lot-10/snow.png",
+  "catalogSize": [
+   512,
+   512
+  ],
+  "catalogPivot": "(256,512) px.",
+  "representation": "atlas",
+  "source": "src/views/hd.js",
+  "symbol": "weapon(",
+  "regions": [
+   {
+    "key": "guns",
+    "path": "assets/atlas/guns.png",
+    "size": [
+     960,
+     640
+    ],
+    "grid": [
+     3,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     1
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       320,
+       320
+      ],
+      "occupied": [
+       0,
+       1,
+       320,
+       319
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "aim every draw",
+  "notes": "250×250 local, pivot bottom center, muzzle (-94,-219) transformed with weaponPose"
+ },
+ {
+  "id": "P047",
+  "name": "Neve / Brum — disparo",
+  "catalogPath": "assets/images/weapons/snow-brum-fire.png",
+  "catalogSize": [
+   1536,
+   1024
+  ],
+  "catalogPivot": "(256,512) px por célula.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "weapon(",
+  "regions": [
+   {
+    "key": "guns",
+    "path": "assets/atlas/guns.png",
+    "size": [
+     960,
+     640
+    ],
+    "grid": [
+     3,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     1
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       320,
+       320
+      ],
+      "occupied": [
+       0,
+       1,
+       320,
+       319
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "9 ticks recoil, 7 ticks flash",
+  "notes": "250×250 local, pivot bottom center, muzzle (-94,-219) transformed with weaponPose"
+ },
+ {
+  "id": "P048",
+  "name": "Neve / Brum — recarga completa",
+  "catalogPath": "assets/images/weapons/snow-brum-reload.png",
+  "catalogSize": [
+   2048,
+   1024
+  ],
+  "catalogPivot": "(256,512) px por célula.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "weapon(",
+  "regions": [
+   {
+    "key": "guns",
+    "path": "assets/atlas/guns.png",
+    "size": [
+     960,
+     640
+    ],
+    "grid": [
+     3,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     1
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       320,
+       320
+      ],
+      "occupied": [
+       0,
+       1,
+       320,
+       319
+      ]
+     }
+    ]
+   },
+   {
+    "key": "hand",
+    "path": "assets/atlas/hand.png",
+    "size": [
+     576,
+     384
+    ],
+    "grid": [
+     3,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.25,
+     0.26
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       192,
+       192
+      ],
+      "occupied": [
+       10,
+       0,
+       182,
+       192
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "39 ticks, open / insert / latch",
+  "notes": "250×250 local, pivot bottom center, muzzle (-94,-219) transformed with weaponPose"
+ },
+ {
+  "id": "P049",
+  "name": "Neve / Noel — pose base",
+  "catalogPath": "assets/images/weapons/snow-noel-idle.png",
+  "catalogSize": [
+   512,
+   512
+  ],
+  "catalogPivot": "(256,512) px.",
+  "representation": "atlas",
+  "source": "src/views/hd.js",
+  "symbol": "weapon(",
+  "regions": [
+   {
+    "key": "guns",
+    "path": "assets/atlas/guns.png",
+    "size": [
+     960,
+     640
+    ],
+    "grid": [
+     3,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     1
+    ],
+    "frames": [
+     {
+      "index": 3,
+      "rect": [
+       0,
+       320,
+       320,
+       320
+      ],
+      "occupied": [
+       0,
+       1,
+       320,
+       319
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "aim every draw",
+  "notes": "250×250 local, pivot bottom center, muzzle (-94,-219) transformed with weaponPose"
+ },
+ {
+  "id": "P050",
+  "name": "Neve / Noel — disparo",
+  "catalogPath": "assets/images/weapons/snow-noel-fire.png",
+  "catalogSize": [
+   1536,
+   1024
+  ],
+  "catalogPivot": "(256,512) px por célula.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "weapon(",
+  "regions": [
+   {
+    "key": "guns",
+    "path": "assets/atlas/guns.png",
+    "size": [
+     960,
+     640
+    ],
+    "grid": [
+     3,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     1
+    ],
+    "frames": [
+     {
+      "index": 3,
+      "rect": [
+       0,
+       320,
+       320,
+       320
+      ],
+      "occupied": [
+       0,
+       1,
+       320,
+       319
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "9 ticks recoil, 7 ticks flash",
+  "notes": "250×250 local, pivot bottom center, muzzle (-94,-219) transformed with weaponPose"
+ },
+ {
+  "id": "P051",
+  "name": "Neve / Noel — recarga completa",
+  "catalogPath": "assets/images/weapons/snow-noel-reload.png",
+  "catalogSize": [
+   2048,
+   1024
+  ],
+  "catalogPivot": "(256,512) px por célula.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "weapon(",
+  "regions": [
+   {
+    "key": "guns",
+    "path": "assets/atlas/guns.png",
+    "size": [
+     960,
+     640
+    ],
+    "grid": [
+     3,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     1
+    ],
+    "frames": [
+     {
+      "index": 3,
+      "rect": [
+       0,
+       320,
+       320,
+       320
+      ],
+      "occupied": [
+       0,
+       1,
+       320,
+       319
+      ]
+     }
+    ]
+   },
+   {
+    "key": "hand",
+    "path": "assets/atlas/hand.png",
+    "size": [
+     576,
+     384
+    ],
+    "grid": [
+     3,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.25,
+     0.26
+    ],
+    "frames": [
+     {
+      "index": 3,
+      "rect": [
+       0,
+       192,
+       192,
+       192
+      ],
+      "occupied": [
+       10,
+       0,
+       182,
+       192
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "39 ticks, open / insert / latch",
+  "notes": "250×250 local, pivot bottom center, muzzle (-94,-219) transformed with weaponPose"
+ },
+ {
+  "id": "P052",
+  "name": "Hortelã / Brum — pose base",
+  "catalogPath": "assets/images/lot-10/mint.png",
+  "catalogSize": [
+   512,
+   512
+  ],
+  "catalogPivot": "(256,512) px.",
+  "representation": "atlas",
+  "source": "src/views/hd.js",
+  "symbol": "weapon(",
+  "regions": [
+   {
+    "key": "guns",
+    "path": "assets/atlas/guns.png",
+    "size": [
+     960,
+     640
+    ],
+    "grid": [
+     3,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     1
+    ],
+    "frames": [
+     {
+      "index": 1,
+      "rect": [
+       320,
+       0,
+       320,
+       320
+      ],
+      "occupied": [
+       0,
+       8,
+       320,
+       311
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "aim every draw",
+  "notes": "250×250 local, pivot bottom center, muzzle (-94,-219) transformed with weaponPose"
+ },
+ {
+  "id": "P053",
+  "name": "Hortelã / Brum — disparo",
+  "catalogPath": "assets/images/weapons/mint-brum-fire.png",
+  "catalogSize": [
+   1536,
+   1024
+  ],
+  "catalogPivot": "(256,512) px por célula.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "weapon(",
+  "regions": [
+   {
+    "key": "guns",
+    "path": "assets/atlas/guns.png",
+    "size": [
+     960,
+     640
+    ],
+    "grid": [
+     3,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     1
+    ],
+    "frames": [
+     {
+      "index": 1,
+      "rect": [
+       320,
+       0,
+       320,
+       320
+      ],
+      "occupied": [
+       0,
+       8,
+       320,
+       311
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "9 ticks recoil, 7 ticks flash",
+  "notes": "250×250 local, pivot bottom center, muzzle (-94,-219) transformed with weaponPose"
+ },
+ {
+  "id": "P054",
+  "name": "Hortelã / Brum — recarga completa",
+  "catalogPath": "assets/images/weapons/mint-brum-reload.png",
+  "catalogSize": [
+   2048,
+   1024
+  ],
+  "catalogPivot": "(256,512) px por célula.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "weapon(",
+  "regions": [
+   {
+    "key": "guns",
+    "path": "assets/atlas/guns.png",
+    "size": [
+     960,
+     640
+    ],
+    "grid": [
+     3,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     1
+    ],
+    "frames": [
+     {
+      "index": 1,
+      "rect": [
+       320,
+       0,
+       320,
+       320
+      ],
+      "occupied": [
+       0,
+       8,
+       320,
+       311
+      ]
+     }
+    ]
+   },
+   {
+    "key": "hand",
+    "path": "assets/atlas/hand.png",
+    "size": [
+     576,
+     384
+    ],
+    "grid": [
+     3,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.25,
+     0.26
+    ],
+    "frames": [
+     {
+      "index": 1,
+      "rect": [
+       192,
+       0,
+       192,
+       192
+      ],
+      "occupied": [
+       2,
+       0,
+       189,
+       192
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "51 ticks, open / insert / latch",
+  "notes": "250×250 local, pivot bottom center, muzzle (-94,-219) transformed with weaponPose"
+ },
+ {
+  "id": "P055",
+  "name": "Hortelã / Noel — pose base",
+  "catalogPath": "assets/images/weapons/mint-noel-idle.png",
+  "catalogSize": [
+   512,
+   512
+  ],
+  "catalogPivot": "(256,512) px.",
+  "representation": "atlas",
+  "source": "src/views/hd.js",
+  "symbol": "weapon(",
+  "regions": [
+   {
+    "key": "guns",
+    "path": "assets/atlas/guns.png",
+    "size": [
+     960,
+     640
+    ],
+    "grid": [
+     3,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     1
+    ],
+    "frames": [
+     {
+      "index": 4,
+      "rect": [
+       320,
+       320,
+       320,
+       320
+      ],
+      "occupied": [
+       0,
+       8,
+       320,
+       311
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "aim every draw",
+  "notes": "250×250 local, pivot bottom center, muzzle (-94,-219) transformed with weaponPose"
+ },
+ {
+  "id": "P056",
+  "name": "Hortelã / Noel — disparo",
+  "catalogPath": "assets/images/weapons/mint-noel-fire.png",
+  "catalogSize": [
+   1536,
+   1024
+  ],
+  "catalogPivot": "(256,512) px por célula.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "weapon(",
+  "regions": [
+   {
+    "key": "guns",
+    "path": "assets/atlas/guns.png",
+    "size": [
+     960,
+     640
+    ],
+    "grid": [
+     3,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     1
+    ],
+    "frames": [
+     {
+      "index": 4,
+      "rect": [
+       320,
+       320,
+       320,
+       320
+      ],
+      "occupied": [
+       0,
+       8,
+       320,
+       311
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "9 ticks recoil, 7 ticks flash",
+  "notes": "250×250 local, pivot bottom center, muzzle (-94,-219) transformed with weaponPose"
+ },
+ {
+  "id": "P057",
+  "name": "Hortelã / Noel — recarga completa",
+  "catalogPath": "assets/images/weapons/mint-noel-reload.png",
+  "catalogSize": [
+   2048,
+   1024
+  ],
+  "catalogPivot": "(256,512) px por célula.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "weapon(",
+  "regions": [
+   {
+    "key": "guns",
+    "path": "assets/atlas/guns.png",
+    "size": [
+     960,
+     640
+    ],
+    "grid": [
+     3,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     1
+    ],
+    "frames": [
+     {
+      "index": 4,
+      "rect": [
+       320,
+       320,
+       320,
+       320
+      ],
+      "occupied": [
+       0,
+       8,
+       320,
+       311
+      ]
+     }
+    ]
+   },
+   {
+    "key": "hand",
+    "path": "assets/atlas/hand.png",
+    "size": [
+     576,
+     384
+    ],
+    "grid": [
+     3,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.25,
+     0.26
+    ],
+    "frames": [
+     {
+      "index": 4,
+      "rect": [
+       192,
+       192,
+       192,
+       192
+      ],
+      "occupied": [
+       2,
+       0,
+       189,
+       192
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "51 ticks, open / insert / latch",
+  "notes": "250×250 local, pivot bottom center, muzzle (-94,-219) transformed with weaponPose"
+ },
+ {
+  "id": "P058",
+  "name": "Aurora / Brum — pose base",
+  "catalogPath": "assets/images/lot-10/aurora.png",
+  "catalogSize": [
+   512,
+   512
+  ],
+  "catalogPivot": "(256,512) px.",
+  "representation": "atlas",
+  "source": "src/views/hd.js",
+  "symbol": "weapon(",
+  "regions": [
+   {
+    "key": "guns",
+    "path": "assets/atlas/guns.png",
+    "size": [
+     960,
+     640
+    ],
+    "grid": [
+     3,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     1
+    ],
+    "frames": [
+     {
+      "index": 2,
+      "rect": [
+       640,
+       0,
+       320,
+       320
+      ],
+      "occupied": [
+       0,
+       8,
+       320,
+       311
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "aim every draw",
+  "notes": "250×250 local, pivot bottom center, muzzle (-94,-219) transformed with weaponPose"
+ },
+ {
+  "id": "P059",
+  "name": "Aurora / Brum — disparo",
+  "catalogPath": "assets/images/weapons/aurora-brum-fire.png",
+  "catalogSize": [
+   1536,
+   1024
+  ],
+  "catalogPivot": "(256,512) px por célula.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "weapon(",
+  "regions": [
+   {
+    "key": "guns",
+    "path": "assets/atlas/guns.png",
+    "size": [
+     960,
+     640
+    ],
+    "grid": [
+     3,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     1
+    ],
+    "frames": [
+     {
+      "index": 2,
+      "rect": [
+       640,
+       0,
+       320,
+       320
+      ],
+      "occupied": [
+       0,
+       8,
+       320,
+       311
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "9 ticks recoil, 7 ticks flash",
+  "notes": "250×250 local, pivot bottom center, muzzle (-94,-219) transformed with weaponPose"
+ },
+ {
+  "id": "P060",
+  "name": "Aurora / Brum — recarga completa",
+  "catalogPath": "assets/images/weapons/aurora-brum-reload.png",
+  "catalogSize": [
+   2048,
+   1024
+  ],
+  "catalogPivot": "(256,512) px por célula.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "weapon(",
+  "regions": [
+   {
+    "key": "guns",
+    "path": "assets/atlas/guns.png",
+    "size": [
+     960,
+     640
+    ],
+    "grid": [
+     3,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     1
+    ],
+    "frames": [
+     {
+      "index": 2,
+      "rect": [
+       640,
+       0,
+       320,
+       320
+      ],
+      "occupied": [
+       0,
+       8,
+       320,
+       311
+      ]
+     }
+    ]
+   },
+   {
+    "key": "hand",
+    "path": "assets/atlas/hand.png",
+    "size": [
+     576,
+     384
+    ],
+    "grid": [
+     3,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.25,
+     0.26
+    ],
+    "frames": [
+     {
+      "index": 2,
+      "rect": [
+       384,
+       0,
+       192,
+       192
+      ],
+      "occupied": [
+       7,
+       0,
+       185,
+       192
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "29 ticks, open / insert / latch",
+  "notes": "250×250 local, pivot bottom center, muzzle (-94,-219) transformed with weaponPose"
+ },
+ {
+  "id": "P061",
+  "name": "Aurora / Noel — pose base",
+  "catalogPath": "assets/images/weapons/aurora-noel-idle.png",
+  "catalogSize": [
+   512,
+   512
+  ],
+  "catalogPivot": "(256,512) px.",
+  "representation": "atlas",
+  "source": "src/views/hd.js",
+  "symbol": "weapon(",
+  "regions": [
+   {
+    "key": "guns",
+    "path": "assets/atlas/guns.png",
+    "size": [
+     960,
+     640
+    ],
+    "grid": [
+     3,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     1
+    ],
+    "frames": [
+     {
+      "index": 5,
+      "rect": [
+       640,
+       320,
+       320,
+       320
+      ],
+      "occupied": [
+       0,
+       8,
+       320,
+       311
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "aim every draw",
+  "notes": "250×250 local, pivot bottom center, muzzle (-94,-219) transformed with weaponPose"
+ },
+ {
+  "id": "P062",
+  "name": "Aurora / Noel — disparo",
+  "catalogPath": "assets/images/weapons/aurora-noel-fire.png",
+  "catalogSize": [
+   1536,
+   1024
+  ],
+  "catalogPivot": "(256,512) px por célula.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "weapon(",
+  "regions": [
+   {
+    "key": "guns",
+    "path": "assets/atlas/guns.png",
+    "size": [
+     960,
+     640
+    ],
+    "grid": [
+     3,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     1
+    ],
+    "frames": [
+     {
+      "index": 5,
+      "rect": [
+       640,
+       320,
+       320,
+       320
+      ],
+      "occupied": [
+       0,
+       8,
+       320,
+       311
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "9 ticks recoil, 7 ticks flash",
+  "notes": "250×250 local, pivot bottom center, muzzle (-94,-219) transformed with weaponPose"
+ },
+ {
+  "id": "P063",
+  "name": "Aurora / Noel — recarga completa",
+  "catalogPath": "assets/images/weapons/aurora-noel-reload.png",
+  "catalogSize": [
+   2048,
+   1024
+  ],
+  "catalogPivot": "(256,512) px por célula.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "weapon(",
+  "regions": [
+   {
+    "key": "guns",
+    "path": "assets/atlas/guns.png",
+    "size": [
+     960,
+     640
+    ],
+    "grid": [
+     3,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     1
+    ],
+    "frames": [
+     {
+      "index": 5,
+      "rect": [
+       640,
+       320,
+       320,
+       320
+      ],
+      "occupied": [
+       0,
+       8,
+       320,
+       311
+      ]
+     }
+    ]
+   },
+   {
+    "key": "hand",
+    "path": "assets/atlas/hand.png",
+    "size": [
+     576,
+     384
+    ],
+    "grid": [
+     3,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.25,
+     0.26
+    ],
+    "frames": [
+     {
+      "index": 5,
+      "rect": [
+       384,
+       192,
+       192,
+       192
+      ],
+      "occupied": [
+       7,
+       0,
+       185,
+       192
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "29 ticks, open / insert / latch",
+  "notes": "250×250 local, pivot bottom center, muzzle (-94,-219) transformed with weaponPose"
+ },
+ {
+  "id": "P064",
+  "name": "Presente de entrega vermelho",
+  "catalogPath": "assets/images/lot-06/gift-red.png",
+  "catalogSize": [
+   256,
+   256
+  ],
+  "catalogPivot": "(128,128) px.",
+  "representation": "atlas",
+  "source": "src/views/hd.js",
+  "symbol": "draw(",
+  "regions": [
+   {
+    "key": "items",
+    "path": "assets/atlas/items.png",
+    "size": [
+     640,
+     640
+    ],
+    "grid": [
+     4,
+     4
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       160,
+       160
+      ],
+      "occupied": [
+       3,
+       0,
+       157,
+       160
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "giftPosition / reactionPosition",
+  "notes": ""
+ },
+ {
+  "id": "P065",
+  "name": "Presente de entrega verde",
+  "catalogPath": "assets/images/lot-06/gift-green.png",
+  "catalogSize": [
+   256,
+   256
+  ],
+  "catalogPivot": "(128,128) px.",
+  "representation": "atlas",
+  "source": "src/views/hd.js",
+  "symbol": "draw(",
+  "regions": [
+   {
+    "key": "items",
+    "path": "assets/atlas/items.png",
+    "size": [
+     640,
+     640
+    ],
+    "grid": [
+     4,
+     4
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 1,
+      "rect": [
+       160,
+       0,
+       160,
+       160
+      ],
+      "occupied": [
+       2,
+       0,
+       157,
+       160
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "giftPosition / reactionPosition",
+  "notes": ""
+ },
+ {
+  "id": "P066",
+  "name": "Presente de entrega violeta",
+  "catalogPath": "assets/images/lot-06/gift-purple.png",
+  "catalogSize": [
+   256,
+   256
+  ],
+  "catalogPivot": "(128,128) px.",
+  "representation": "atlas",
+  "source": "src/views/hd.js",
+  "symbol": "draw(",
+  "regions": [
+   {
+    "key": "items",
+    "path": "assets/atlas/items.png",
+    "size": [
+     640,
+     640
+    ],
+    "grid": [
+     4,
+     4
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 2,
+      "rect": [
+       320,
+       0,
+       160,
+       160
+      ],
+      "occupied": [
+       5,
+       0,
+       155,
+       160
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "giftPosition / reactionPosition",
+  "notes": ""
+ },
+ {
+  "id": "P067",
+  "name": "Presente hostil vindo ao jogador",
+  "catalogPath": "assets/images/lot-07/incoming.png",
+  "catalogSize": [
+   512,
+   512
+  ],
+  "catalogPivot": "(256,256) px.",
+  "representation": "atlas",
+  "source": "src/views/hd.js",
+  "symbol": "draw(",
+  "regions": [
+   {
+    "key": "items",
+    "path": "assets/atlas/items.png",
+    "size": [
+     640,
+     640
+    ],
+    "grid": [
+     4,
+     4
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 4,
+      "rect": [
+       0,
+       160,
+       160,
+       160
+      ],
+      "occupied": [
+       0,
+       3,
+       160,
+       157
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "giftPosition / reactionPosition",
+  "notes": ""
+ },
+ {
+  "id": "P068",
+  "name": "Presente hostil no epílogo",
+  "catalogPath": "assets/images/gifts/incoming-cursed.png",
+  "catalogSize": [
+   512,
+   512
+  ],
+  "catalogPivot": "(256,256) px.",
+  "representation": "atlas",
+  "source": "src/views/hd.js",
+  "symbol": "draw(",
+  "regions": [
+   {
+    "key": "items",
+    "path": "assets/atlas/items.png",
+    "size": [
+     640,
+     640
+    ],
+    "grid": [
+     4,
+     4
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 5,
+      "rect": [
+       160,
+       160,
+       160,
+       160
+      ],
+      "occupied": [
+       0,
+       1,
+       160,
+       158
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "giftPosition / reactionPosition",
+  "notes": ""
+ },
+ {
+  "id": "P069",
+  "name": "Presente interceptado — explosão de papel",
+  "catalogPath": "assets/images/gifts/intercept.png",
+  "catalogSize": [
+   768,
+   384
+  ],
+  "catalogPivot": "(96,96) px por célula.",
+  "representation": "runtime",
+  "source": "src/views/hd.js",
+  "symbol": "event(",
+  "regions": [],
+  "timing": "HUD state or simulation ticks",
+  "notes": "Real-time effects or scalable DOM/CSS, no separate PNG."
+ },
+ {
+  "id": "P070",
+  "name": "Entrega concluída na chaminé",
+  "catalogPath": "assets/images/gifts/delivered.png",
+  "catalogSize": [
+   576,
+   384
+  ],
+  "catalogPivot": "(96,96) px por célula.",
+  "representation": "runtime",
+  "source": "src/views/hd.js",
+  "symbol": "event(",
+  "regions": [],
+  "timing": "HUD state or simulation ticks",
+  "notes": "Real-time effects or scalable DOM/CSS, no separate PNG."
+ },
+ {
+  "id": "P071",
+  "name": "Bola de neve — Impacto mágico",
+  "catalogPath": "assets/images/buffs/orb-damage.png",
+  "catalogSize": [
+   128,
+   128
+  ],
+  "catalogPivot": "(64,64) px.",
+  "representation": "atlas",
+  "source": "src/views/hd.js",
+  "symbol": "draw(",
+  "regions": [
+   {
+    "key": "items",
+    "path": "assets/atlas/items.png",
+    "size": [
+     640,
+     640
+    ],
+    "grid": [
+     4,
+     4
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 8,
+      "rect": [
+       0,
+       320,
+       160,
+       160
+      ],
+      "occupied": [
+       0,
+       1,
+       160,
+       159
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "orbPosition, remaining lifetime arc",
+  "notes": ""
+ },
+ {
+  "id": "P072",
+  "name": "Bola de neve — Munição infinita",
+  "catalogPath": "assets/images/buffs/orb-ammo.png",
+  "catalogSize": [
+   128,
+   128
+  ],
+  "catalogPivot": "(64,64) px.",
+  "representation": "atlas",
+  "source": "src/views/hd.js",
+  "symbol": "draw(",
+  "regions": [
+   {
+    "key": "items",
+    "path": "assets/atlas/items.png",
+    "size": [
+     640,
+     640
+    ],
+    "grid": [
+     4,
+     4
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 9,
+      "rect": [
+       160,
+       320,
+       160,
+       160
+      ],
+      "occupied": [
+       0,
+       1,
+       160,
+       158
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "orbPosition, remaining lifetime arc",
+  "notes": ""
+ },
+ {
+  "id": "P073",
+  "name": "Bola de neve — Gelo corrosivo",
+  "catalogPath": "assets/images/buffs/orb-frost.png",
+  "catalogSize": [
+   128,
+   128
+  ],
+  "catalogPivot": "(64,64) px.",
+  "representation": "atlas",
+  "source": "src/views/hd.js",
+  "symbol": "draw(",
+  "regions": [
+   {
+    "key": "items",
+    "path": "assets/atlas/items.png",
+    "size": [
+     640,
+     640
+    ],
+    "grid": [
+     4,
+     4
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 10,
+      "rect": [
+       320,
+       320,
+       160,
+       160
+      ],
+      "occupied": [
+       0,
+       1,
+       160,
+       159
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "orbPosition, remaining lifetime arc",
+  "notes": ""
+ },
+ {
+  "id": "P074",
+  "name": "Bola de neve — Quebra-pacotes",
+  "catalogPath": "assets/images/buffs/orb-breaker.png",
+  "catalogSize": [
+   128,
+   128
+  ],
+  "catalogPivot": "(64,64) px.",
+  "representation": "atlas",
+  "source": "src/views/hd.js",
+  "symbol": "draw(",
+  "regions": [
+   {
+    "key": "items",
+    "path": "assets/atlas/items.png",
+    "size": [
+     640,
+     640
+    ],
+    "grid": [
+     4,
+     4
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 11,
+      "rect": [
+       480,
+       320,
+       160,
+       160
+      ],
+      "occupied": [
+       0,
+       2,
+       160,
+       158
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "orbPosition, remaining lifetime arc",
+  "notes": ""
+ },
+ {
+  "id": "P075",
+  "name": "Bola de neve — Escudo",
+  "catalogPath": "assets/images/buffs/orb-shield.png",
+  "catalogSize": [
+   128,
+   128
+  ],
+  "catalogPivot": "(64,64) px.",
+  "representation": "atlas",
+  "source": "src/views/hd.js",
+  "symbol": "draw(",
+  "regions": [
+   {
+    "key": "items",
+    "path": "assets/atlas/items.png",
+    "size": [
+     640,
+     640
+    ],
+    "grid": [
+     4,
+     4
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 12,
+      "rect": [
+       0,
+       480,
+       160,
+       160
+      ],
+      "occupied": [
+       0,
+       0,
+       160,
+       160
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "orbPosition, remaining lifetime arc",
+  "notes": ""
+ },
+ {
+  "id": "P076",
+  "name": "Bola de neve — Purificar chaminé",
+  "catalogPath": "assets/images/buffs/orb-chimney.png",
+  "catalogSize": [
+   128,
+   128
+  ],
+  "catalogPivot": "(64,64) px.",
+  "representation": "atlas",
+  "source": "src/views/hd.js",
+  "symbol": "draw(",
+  "regions": [
+   {
+    "key": "items",
+    "path": "assets/atlas/items.png",
+    "size": [
+     640,
+     640
+    ],
+    "grid": [
+     4,
+     4
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 13,
+      "rect": [
+       160,
+       480,
+       160,
+       160
+      ],
+      "occupied": [
+       0,
+       0,
+       160,
+       159
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "orbPosition, remaining lifetime arc",
+  "notes": ""
+ },
+ {
+  "id": "P077",
+  "name": "Bola de neve — Freio mágico",
+  "catalogPath": "assets/images/buffs/orb-reins.png",
+  "catalogSize": [
+   128,
+   128
+  ],
+  "catalogPivot": "(64,64) px.",
+  "representation": "atlas",
+  "source": "src/views/hd.js",
+  "symbol": "draw(",
+  "regions": [
+   {
+    "key": "items",
+    "path": "assets/atlas/items.png",
+    "size": [
+     640,
+     640
+    ],
+    "grid": [
+     4,
+     4
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 14,
+      "rect": [
+       320,
+       480,
+       160,
+       160
+      ],
+      "occupied": [
+       0,
+       1,
+       160,
+       159
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "orbPosition, remaining lifetime arc",
+  "notes": ""
+ },
+ {
+  "id": "P078",
+  "name": "Atlas de ícones dos sete buffs",
+  "catalogPath": "assets/images/buffs/buff-icons.png",
+  "catalogSize": [
+   256,
+   128
+  ],
+  "catalogPivot": "(32,32) px por célula.",
+  "representation": "atlas",
+  "source": "src/views/ui.js",
+  "symbol": "background-position",
+  "regions": [
+   {
+    "key": "items",
+    "path": "assets/atlas/items.png",
+    "size": [
+     640,
+     640
+    ],
+    "grid": [
+     4,
+     4
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 8,
+      "rect": [
+       0,
+       320,
+       160,
+       160
+      ],
+      "occupied": [
+       0,
+       1,
+       160,
+       159
+      ]
+     },
+     {
+      "index": 9,
+      "rect": [
+       160,
+       320,
+       160,
+       160
+      ],
+      "occupied": [
+       0,
+       1,
+       160,
+       158
+      ]
+     },
+     {
+      "index": 10,
+      "rect": [
+       320,
+       320,
+       160,
+       160
+      ],
+      "occupied": [
+       0,
+       1,
+       160,
+       159
+      ]
+     },
+     {
+      "index": 11,
+      "rect": [
+       480,
+       320,
+       160,
+       160
+      ],
+      "occupied": [
+       0,
+       2,
+       160,
+       158
+      ]
+     },
+     {
+      "index": 12,
+      "rect": [
+       0,
+       480,
+       160,
+       160
+      ],
+      "occupied": [
+       0,
+       0,
+       160,
+       160
+      ]
+     },
+     {
+      "index": 13,
+      "rect": [
+       160,
+       480,
+       160,
+       160
+      ],
+      "occupied": [
+       0,
+       0,
+       160,
+       159
+      ]
+     },
+     {
+      "index": 14,
+      "rect": [
+       320,
+       480,
+       160,
+       160
+      ],
+      "occupied": [
+       0,
+       1,
+       160,
+       159
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "HUD seconds",
+  "notes": ""
+ },
+ {
+  "id": "P079",
+  "name": "Buff coletado — estourar bola de neve",
+  "catalogPath": "assets/images/buffs/orb-pop.png",
+  "catalogSize": [
+   384,
+   256
+  ],
+  "catalogPivot": "(64,64) px por célula.",
+  "representation": "runtime",
+  "source": "src/views/hd.js",
+  "symbol": "event(",
+  "regions": [],
+  "timing": "HUD state or simulation ticks",
+  "notes": "Real-time effects or scalable DOM/CSS, no separate PNG."
+ },
+ {
+  "id": "P080",
+  "name": "Marcador de destino de entrega",
+  "catalogPath": "assets/images/targets/chimney-delivery-mark.png",
+  "catalogSize": [
+   192,
+   96
+  ],
+  "catalogPivot": "(96,48) px.",
+  "representation": "runtime",
+  "source": "src/views/procedural.js",
+  "symbol": "drawDeliveryGuide(",
+  "regions": [],
+  "timing": "HUD state or simulation ticks",
+  "notes": "Real-time effects or scalable DOM/CSS, no separate PNG."
+ },
+ {
+  "id": "P081",
+  "name": "Alvo de purificação de chaminé",
+  "catalogPath": "assets/images/targets/chimney-purify.png",
+  "catalogSize": [
+   192,
+   96
+  ],
+  "catalogPivot": "(96,48) px.",
+  "representation": "runtime",
+  "source": "src/views/procedural.js",
+  "symbol": "drawPowerTargets(",
+  "regions": [],
+  "timing": "HUD state or simulation ticks",
+  "notes": "Real-time effects or scalable DOM/CSS, no separate PNG."
+ },
+ {
+  "id": "P082",
+  "name": "Alvo de frear rena",
+  "catalogPath": "assets/images/targets/reindeer-brake.png",
+  "catalogSize": [
+   160,
+   160
+  ],
+  "catalogPivot": "(80,80) px.",
+  "representation": "runtime",
+  "source": "src/views/procedural.js",
+  "symbol": "drawPowerTargets(",
+  "regions": [],
+  "timing": "HUD state or simulation ticks",
+  "notes": "Real-time effects or scalable DOM/CSS, no separate PNG."
+ },
+ {
+  "id": "P083",
+  "name": "Mira do jogador",
+  "catalogPath": "assets/images/targets/crosshair.png",
+  "catalogSize": [
+   96,
+   96
+  ],
+  "catalogPivot": "(48,48) px.",
+  "representation": "runtime",
+  "source": "src/views/hd.js",
+  "symbol": "draw(",
+  "regions": [],
+  "timing": "HUD state or simulation ticks",
+  "notes": "Real-time effects or scalable DOM/CSS, no separate PNG."
+ },
+ {
+  "id": "P084",
+  "name": "Ícone de zona de perigo",
+  "catalogPath": "assets/images/targets/danger-icon.png",
+  "catalogSize": [
+   64,
+   64
+  ],
+  "catalogPivot": "(32,32) px.",
+  "representation": "runtime",
+  "source": "src/views/procedural.js",
+  "symbol": "drawCombat(",
+  "regions": [],
+  "timing": "HUD state or simulation ticks",
+  "notes": "Real-time effects or scalable DOM/CSS, no separate PNG."
+ },
+ {
+  "id": "P085",
+  "name": "Muzzle flash — clarão do disparo",
+  "catalogPath": "assets/images/fx/muzzle-flash.png",
+  "catalogSize": [
+   384,
+   256
+  ],
+  "catalogPivot": "(64,64) px por célula.",
+  "representation": "runtime",
+  "source": "src/views/hd.js",
+  "symbol": "weapon(",
+  "regions": [],
+  "timing": "HUD state or simulation ticks",
+  "notes": "Real-time effects or scalable DOM/CSS, no separate PNG."
+ },
+ {
+  "id": "P086",
+  "name": "Impacto no chefe",
+  "catalogPath": "assets/images/fx/boss-hit.png",
+  "catalogSize": [
+   384,
+   256
+  ],
+  "catalogPivot": "(64,64) px por célula.",
+  "representation": "runtime",
+  "source": "src/views/hd.js",
+  "symbol": "event(",
+  "regions": [],
+  "timing": "HUD state or simulation ticks",
+  "notes": "Real-time effects or scalable DOM/CSS, no separate PNG."
+ },
+ {
+  "id": "P087",
+  "name": "Frost — gelo corrosivo",
+  "catalogPath": "assets/images/fx/frost.png",
+  "catalogSize": [
+   768,
+   384
+  ],
+  "catalogPivot": "(96,96) px por célula.",
+  "representation": "runtime",
+  "source": "src/views/hd.js",
+  "symbol": "team(",
+  "regions": [],
+  "timing": "HUD state or simulation ticks",
+  "notes": "Real-time effects or scalable DOM/CSS, no separate PNG."
+ },
+ {
+  "id": "P088",
+  "name": "Escudo ativo",
+  "catalogPath": "assets/images/fx/shield.png",
+  "catalogSize": [
+   1024,
+   512
+  ],
+  "catalogPivot": "(128,220) px por célula.",
+  "representation": "runtime",
+  "source": "src/views/procedural.js",
+  "symbol": "drawCombat(",
+  "regions": [],
+  "timing": "HUD state or simulation ticks",
+  "notes": "Real-time effects or scalable DOM/CSS, no separate PNG."
+ },
+ {
+  "id": "P089",
+  "name": "Escudo bloqueando impacto",
+  "catalogPath": "assets/images/fx/shield-block.png",
+  "catalogSize": [
+   576,
+   384
+  ],
+  "catalogPivot": "(96,96) px por célula.",
+  "representation": "runtime",
+  "source": "src/views/hd.js",
+  "symbol": "draw(",
+  "regions": [],
+  "timing": "HUD state or simulation ticks",
+  "notes": "Real-time effects or scalable DOM/CSS, no separate PNG."
+ },
+ {
+  "id": "P090",
+  "name": "Quebra-pacotes hostis",
+  "catalogPath": "assets/images/fx/breaker.png",
+  "catalogSize": [
+   576,
+   384
+  ],
+  "catalogPivot": "(96,96) px por célula.",
+  "representation": "runtime",
+  "source": "src/views/hd.js",
+  "symbol": "event(",
+  "regions": [],
+  "timing": "HUD state or simulation ticks",
+  "notes": "Real-time effects or scalable DOM/CSS, no separate PNG."
+ },
+ {
+  "id": "P091",
+  "name": "Purificação da chaminé",
+  "catalogPath": "assets/images/fx/purify.png",
+  "catalogSize": [
+   768,
+   384
+  ],
+  "catalogPivot": "(96,96) px por célula.",
+  "representation": "runtime",
+  "source": "src/views/hd.js",
+  "symbol": "event(",
+  "regions": [],
+  "timing": "HUD state or simulation ticks",
+  "notes": "Real-time effects or scalable DOM/CSS, no separate PNG."
+ },
+ {
+  "id": "P092",
+  "name": "Freio mágico do trenó",
+  "catalogPath": "assets/images/fx/brake.png",
+  "catalogSize": [
+   768,
+   384
+  ],
+  "catalogPivot": "(96,96) px por célula.",
+  "representation": "runtime",
+  "source": "src/views/hd.js",
+  "symbol": "team(",
+  "regions": [],
+  "timing": "HUD state or simulation ticks",
+  "notes": "Real-time effects or scalable DOM/CSS, no separate PNG."
+ },
+ {
+  "id": "P093",
+  "name": "Esquiva confirmada",
+  "catalogPath": "assets/images/fx/evade.png",
+  "catalogSize": [
+   384,
+   256
+  ],
+  "catalogPivot": "(64,64) px por célula.",
+  "representation": "runtime",
+  "source": "src/views/hd.js",
+  "symbol": "event(",
+  "regions": [],
+  "timing": "HUD state or simulation ticks",
+  "notes": "Real-time effects or scalable DOM/CSS, no separate PNG."
+ },
+ {
+  "id": "P094",
+  "name": "Dano recebido",
+  "catalogPath": "assets/images/fx/player-hit.png",
+  "catalogSize": [
+   576,
+   384
+  ],
+  "catalogPivot": "(96,96) px por célula.",
+  "representation": "runtime",
+  "source": "src/views/hd.js",
+  "symbol": "draw(",
+  "regions": [],
+  "timing": "HUD state or simulation ticks",
+  "notes": "Real-time effects or scalable DOM/CSS, no separate PNG."
+ },
+ {
+  "id": "P095",
+  "name": "Retorno do chefe",
+  "catalogPath": "assets/images/fx/boss-return.png",
+  "catalogSize": [
+   768,
+   384
+  ],
+  "catalogPivot": "(96,96) px por célula.",
+  "representation": "runtime",
+  "source": "src/views/hd.js",
+  "symbol": "draw(",
+  "regions": [],
+  "timing": "HUD state or simulation ticks",
+  "notes": "Real-time effects or scalable DOM/CSS, no separate PNG."
+ },
+ {
+  "id": "P096",
+  "name": "Partículas de neve e confete — atlas leve",
+  "catalogPath": "assets/images/fx/particles.png",
+  "catalogSize": [
+   128,
+   128
+  ],
+  "catalogPivot": "(0,0) px.",
+  "representation": "runtime",
+  "source": "src/views/hd.js",
+  "symbol": "snow(",
+  "regions": [],
+  "timing": "HUD state or simulation ticks",
+  "notes": "Real-time effects or scalable DOM/CSS, no separate PNG."
+ },
+ {
+  "id": "P097",
+  "name": "Atlas de ícones essenciais do HUD",
+  "catalogPath": "assets/images/ui/hud-icons.png",
+  "catalogSize": [
+   256,
+   256
+  ],
+  "catalogPivot": "(0,0) px.",
+  "representation": "runtime",
+  "source": "style.css",
+  "symbol": "#buffs",
+  "regions": [],
+  "timing": "HUD state or simulation ticks",
+  "notes": "Real-time effects or scalable DOM/CSS, no separate PNG."
+ },
+ {
+  "id": "P098",
+  "name": "Moldura de painel UI",
+  "catalogPath": "assets/images/ui/panel-frame.png",
+  "catalogSize": [
+   256,
+   256
+  ],
+  "catalogPivot": "(0,0) px.",
+  "representation": "runtime",
+  "source": "style.css",
+  "symbol": ".panel",
+  "regions": [],
+  "timing": "HUD state or simulation ticks",
+  "notes": "Real-time effects or scalable DOM/CSS, no separate PNG."
+ },
+ {
+  "id": "P099",
+  "name": "Botão primário 9-slice",
+  "catalogPath": "assets/images/ui/button-primary.png",
+  "catalogSize": [
+   256,
+   96
+  ],
+  "catalogPivot": "(0,0) px.",
+  "representation": "runtime",
+  "source": "style.css",
+  "symbol": "button.primary",
+  "regions": [],
+  "timing": "HUD state or simulation ticks",
+  "notes": "Real-time effects or scalable DOM/CSS, no separate PNG."
+ },
+ {
+  "id": "P100",
+  "name": "Botão secundário 9-slice",
+  "catalogPath": "assets/images/ui/button-secondary.png",
+  "catalogSize": [
+   256,
+   96
+  ],
+  "catalogPivot": "(0,0) px.",
+  "representation": "runtime",
+  "source": "style.css",
+  "symbol": ".hd button",
+  "regions": [],
+  "timing": "HUD state or simulation ticks",
+  "notes": "Real-time effects or scalable DOM/CSS, no separate PNG."
+ },
+ {
+  "id": "P101",
+  "name": "Barra / medidor vazio",
+  "catalogPath": "assets/images/ui/meter-frame.png",
+  "catalogSize": [
+   256,
+   32
+  ],
+  "catalogPivot": "(0,0) px.",
+  "representation": "runtime",
+  "source": "style.css",
+  "symbol": ".meter",
+  "regions": [],
+  "timing": "HUD state or simulation ticks",
+  "notes": "Real-time effects or scalable DOM/CSS, no separate PNG."
+ },
+ {
+  "id": "P102",
+  "name": "Duas cartas de seleção de capítulo — atlas",
+  "catalogPath": "assets/images/ui/chapter-art.png",
+  "catalogSize": [
+   640,
+   360
+  ],
+  "catalogPivot": "(0,0) px.",
+  "representation": "hybrid",
+  "source": "style.css",
+  "symbol": ".chapter-choice",
+  "regions": [
+   {
+    "key": "brum",
+    "path": "assets/images/characters/brum.png",
+    "size": [
+     384,
+     512
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       384,
+       512
+      ],
+      "occupied": [
+       94,
+       67,
+       332,
+       480
+      ]
+     }
+    ]
+   },
+   {
+    "key": "true-noel",
+    "path": "assets/images/characters/true-noel.png",
+    "size": [
+     384,
+     512
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       384,
+       512
+      ],
+      "occupied": [
+       93,
+       67,
+       332,
+       480
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "HUD state or simulation ticks",
+  "notes": "Real-time effects or scalable DOM/CSS, no separate PNG."
+ },
+ {
+  "id": "P103",
+  "name": "Prólogo — 01 / A vila",
+  "catalogPath": "assets/images/story/prologue-village.png",
+  "catalogSize": [
+   1280,
+   720
+  ],
+  "catalogPivot": "(0,0) px.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "story(",
+  "regions": [
+   {
+    "key": "story",
+    "path": "assets/atlas/story.png",
+    "size": [
+     1260,
+     1260
+    ],
+    "grid": [
+     3,
+     3
+    ],
+    "alpha": false,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       420,
+       420
+      ],
+      "occupied": [
+       0,
+       0,
+       420,
+       420
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "story state until continue",
+  "notes": "Story tiles inset 12px. Recombined art and foreground props, no baked text."
+ },
+ {
+  "id": "P104",
+  "name": "Prólogo — 02 / A meia vazia",
+  "catalogPath": "assets/images/story/prologue-stocking.png",
+  "catalogSize": [
+   1280,
+   720
+  ],
+  "catalogPivot": "(0,0) px.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "story(",
+  "regions": [
+   {
+    "key": "story",
+    "path": "assets/atlas/story.png",
+    "size": [
+     1260,
+     1260
+    ],
+    "grid": [
+     3,
+     3
+    ],
+    "alpha": false,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 1,
+      "rect": [
+       420,
+       0,
+       420,
+       420
+      ],
+      "occupied": [
+       0,
+       0,
+       420,
+       420
+      ]
+     }
+    ]
+   },
+   {
+    "key": "items",
+    "path": "assets/atlas/items.png",
+    "size": [
+     640,
+     640
+    ],
+    "grid": [
+     4,
+     4
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 7,
+      "rect": [
+       480,
+       160,
+       160,
+       160
+      ],
+      "occupied": [
+       3,
+       0,
+       157,
+       160
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "story state until continue",
+  "notes": "Story tiles inset 12px. Recombined art and foreground props, no baked text."
+ },
+ {
+  "id": "P105",
+  "name": "Prólogo — 03 / O plano",
+  "catalogPath": "assets/images/lot-01/intro.png",
+  "catalogSize": [
+   1280,
+   720
+  ],
+  "catalogPivot": "(0,0) px.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "story(",
+  "regions": [
+   {
+    "key": "story",
+    "path": "assets/atlas/story.png",
+    "size": [
+     1260,
+     1260
+    ],
+    "grid": [
+     3,
+     3
+    ],
+    "alpha": false,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 2,
+      "rect": [
+       840,
+       0,
+       420,
+       420
+      ],
+      "occupied": [
+       0,
+       0,
+       420,
+       420
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "story state until continue",
+  "notes": "Story tiles inset 12px. Recombined art and foreground props, no baked text."
+ },
+ {
+  "id": "P106",
+  "name": "Etiqueta violeta isolada",
+  "catalogPath": "assets/images/lot-06/label.png",
+  "catalogSize": [
+   256,
+   256
+  ],
+  "catalogPivot": "(128,128) px.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "story(",
+  "regions": [
+   {
+    "key": "items",
+    "path": "assets/atlas/items.png",
+    "size": [
+     640,
+     640
+    ],
+    "grid": [
+     4,
+     4
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 15,
+      "rect": [
+       480,
+       480,
+       160,
+       160
+      ],
+      "occupied": [
+       0,
+       13,
+       160,
+       146
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "story state until continue",
+  "notes": "Story tiles inset 12px. Recombined art and foreground props, no baked text."
+ },
+ {
+  "id": "P107",
+  "name": "Carta isolada",
+  "catalogPath": "assets/images/lot-06/letter.png",
+  "catalogSize": [
+   256,
+   256
+  ],
+  "catalogPivot": "(128,128) px.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "story(",
+  "regions": [
+   {
+    "key": "items",
+    "path": "assets/atlas/items.png",
+    "size": [
+     640,
+     640
+    ],
+    "grid": [
+     4,
+     4
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 15,
+      "rect": [
+       480,
+       480,
+       160,
+       160
+      ],
+      "occupied": [
+       0,
+       13,
+       160,
+       146
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "story state until continue",
+  "notes": "Story tiles inset 12px. Recombined art and foreground props, no baked text."
+ },
+ {
+  "id": "P108",
+  "name": "Meia vazia isolada",
+  "catalogPath": "assets/images/story/stocking.png",
+  "catalogSize": [
+   256,
+   256
+  ],
+  "catalogPivot": "(128,128) px.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "story(",
+  "regions": [
+   {
+    "key": "items",
+    "path": "assets/atlas/items.png",
+    "size": [
+     640,
+     640
+    ],
+    "grid": [
+     4,
+     4
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 7,
+      "rect": [
+       480,
+       160,
+       160,
+       160
+      ],
+      "occupied": [
+       3,
+       0,
+       157,
+       160
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "story state until continue",
+  "notes": "Story tiles inset 12px. Recombined art and foreground props, no baked text."
+ },
+ {
+  "id": "P109",
+  "name": "Prólogo — interlúdio 1 / A etiqueta",
+  "catalogPath": "assets/images/story/prologue-act1.png",
+  "catalogSize": [
+   1280,
+   720
+  ],
+  "catalogPivot": "(0,0) px.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "story(",
+  "regions": [
+   {
+    "key": "story",
+    "path": "assets/atlas/story.png",
+    "size": [
+     1260,
+     1260
+    ],
+    "grid": [
+     3,
+     3
+    ],
+    "alpha": false,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 3,
+      "rect": [
+       0,
+       420,
+       420,
+       420
+      ],
+      "occupied": [
+       0,
+       0,
+       420,
+       420
+      ]
+     }
+    ]
+   },
+   {
+    "key": "items",
+    "path": "assets/atlas/items.png",
+    "size": [
+     640,
+     640
+    ],
+    "grid": [
+     4,
+     4
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 15,
+      "rect": [
+       480,
+       480,
+       160,
+       160
+      ],
+      "occupied": [
+       0,
+       13,
+       160,
+       146
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "story state until continue",
+  "notes": "Story tiles inset 12px. Recombined art and foreground props, no baked text."
+ },
+ {
+  "id": "P110",
+  "name": "Prólogo — interlúdio 2 / A carta",
+  "catalogPath": "assets/images/story/prologue-act2.png",
+  "catalogSize": [
+   1280,
+   720
+  ],
+  "catalogPivot": "(0,0) px.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "story(",
+  "regions": [
+   {
+    "key": "story",
+    "path": "assets/atlas/story.png",
+    "size": [
+     1260,
+     1260
+    ],
+    "grid": [
+     3,
+     3
+    ],
+    "alpha": false,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 3,
+      "rect": [
+       0,
+       420,
+       420,
+       420
+      ],
+      "occupied": [
+       0,
+       0,
+       420,
+       420
+      ]
+     }
+    ]
+   },
+   {
+    "key": "items",
+    "path": "assets/atlas/items.png",
+    "size": [
+     640,
+     640
+    ],
+    "grid": [
+     4,
+     4
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 15,
+      "rect": [
+       480,
+       480,
+       160,
+       160
+      ],
+      "occupied": [
+       0,
+       13,
+       160,
+       146
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "story state until continue",
+  "notes": "Story tiles inset 12px. Recombined art and foreground props, no baked text."
+ },
+ {
+  "id": "P111",
+  "name": "Prólogo — interlúdio 3 / A torre",
+  "catalogPath": "assets/images/story/prologue-act3.png",
+  "catalogSize": [
+   1280,
+   720
+  ],
+  "catalogPivot": "(0,0) px.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "story(",
+  "regions": [
+   {
+    "key": "story",
+    "path": "assets/atlas/story.png",
+    "size": [
+     1260,
+     1260
+    ],
+    "grid": [
+     3,
+     3
+    ],
+    "alpha": false,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 1,
+      "rect": [
+       420,
+       0,
+       420,
+       420
+      ],
+      "occupied": [
+       0,
+       0,
+       420,
+       420
+      ]
+     }
+    ]
+   },
+   {
+    "key": "brum-lookout",
+    "path": "assets/images/menu/brum-lookout.png",
+    "size": [
+     384,
+     512
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       384,
+       512
+      ],
+      "occupied": [
+       5,
+       20,
+       375,
+       480
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "story state until continue",
+  "notes": "Story tiles inset 12px. Recombined art and foreground props, no baked text."
+ },
+ {
+  "id": "P112",
+  "name": "Prólogo — interlúdio 4 / A última caixa",
+  "catalogPath": "assets/images/story/prologue-act4.png",
+  "catalogSize": [
+   1280,
+   720
+  ],
+  "catalogPivot": "(0,0) px.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "story(",
+  "regions": [
+   {
+    "key": "story",
+    "path": "assets/atlas/story.png",
+    "size": [
+     1260,
+     1260
+    ],
+    "grid": [
+     3,
+     3
+    ],
+    "alpha": false,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 4,
+      "rect": [
+       420,
+       420,
+       420,
+       420
+      ],
+      "occupied": [
+       0,
+       0,
+       420,
+       420
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "story state until continue",
+  "notes": "Story tiles inset 12px. Recombined art and foreground props, no baked text."
+ },
+ {
+  "id": "P113",
+  "name": "Prólogo — vitória / A máscara prestes a cair",
+  "catalogPath": "assets/images/lot-01/victory.png",
+  "catalogSize": [
+   1280,
+   720
+  ],
+  "catalogPivot": "(0,0) px.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "story(",
+  "regions": [
+   {
+    "key": "story",
+    "path": "assets/atlas/story.png",
+    "size": [
+     1260,
+     1260
+    ],
+    "grid": [
+     3,
+     3
+    ],
+    "alpha": false,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 5,
+      "rect": [
+       840,
+       420,
+       420,
+       420
+      ],
+      "occupied": [
+       0,
+       0,
+       420,
+       420
+      ]
+     }
+    ]
+   },
+   {
+    "key": "items",
+    "path": "assets/atlas/items.png",
+    "size": [
+     640,
+     640
+    ],
+    "grid": [
+     4,
+     4
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 3,
+      "rect": [
+       480,
+       0,
+       160,
+       160
+      ],
+      "occupied": [
+       4,
+       0,
+       155,
+       160
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "story state until continue",
+  "notes": "Story tiles inset 12px. Recombined art and foreground props, no baked text."
+ },
+ {
+  "id": "P114",
+  "name": "Prólogo — derrota / Game over",
+  "catalogPath": "assets/images/lot-01/defeat.png",
+  "catalogSize": [
+   1280,
+   720
+  ],
+  "catalogPivot": "(0,0) px.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "story(",
+  "regions": [
+   {
+    "key": "story",
+    "path": "assets/atlas/story.png",
+    "size": [
+     1260,
+     1260
+    ],
+    "grid": [
+     3,
+     3
+    ],
+    "alpha": false,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       420,
+       420
+      ],
+      "occupied": [
+       0,
+       0,
+       420,
+       420
+      ]
+     }
+    ]
+   },
+   {
+    "key": "brum",
+    "path": "assets/images/characters/brum.png",
+    "size": [
+     384,
+     512
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       384,
+       512
+      ],
+      "occupied": [
+       94,
+       67,
+       332,
+       480
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "story state until continue",
+  "notes": "Story tiles inset 12px. Recombined art and foreground props, no baked text."
+ },
+ {
+  "id": "P115",
+  "name": "Epílogo — 01 / A máscara cai",
+  "catalogPath": "assets/images/story/epilogue-reveal.png",
+  "catalogSize": [
+   1280,
+   720
+  ],
+  "catalogPivot": "(0,0) px.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "story(",
+  "regions": [
+   {
+    "key": "story",
+    "path": "assets/atlas/story.png",
+    "size": [
+     1260,
+     1260
+    ],
+    "grid": [
+     3,
+     3
+    ],
+    "alpha": false,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 5,
+      "rect": [
+       840,
+       420,
+       420,
+       420
+      ],
+      "occupied": [
+       0,
+       0,
+       420,
+       420
+      ]
+     },
+     {
+      "index": 6,
+      "rect": [
+       0,
+       840,
+       420,
+       420
+      ],
+      "occupied": [
+       0,
+       0,
+       420,
+       420
+      ]
+     }
+    ]
+   },
+   {
+    "key": "impostor",
+    "path": "assets/images/characters/impostor.png",
+    "size": [
+     256,
+     256
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       256,
+       256
+      ],
+      "occupied": [
+       96,
+       103,
+       194,
+       254
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "story state until continue",
+  "notes": "Story tiles inset 12px. Recombined art and foreground props, no baked text."
+ },
+ {
+  "id": "P116",
+  "name": "Epílogo — 02 / A maldição",
+  "catalogPath": "assets/images/story/epilogue-skeletons.png",
+  "catalogSize": [
+   1280,
+   720
+  ],
+  "catalogPivot": "(0,0) px.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "story(",
+  "regions": [
+   {
+    "key": "story",
+    "path": "assets/atlas/story.png",
+    "size": [
+     1260,
+     1260
+    ],
+    "grid": [
+     3,
+     3
+    ],
+    "alpha": false,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 7,
+      "rect": [
+       420,
+       840,
+       420,
+       420
+      ],
+      "occupied": [
+       0,
+       0,
+       420,
+       420
+      ]
+     }
+    ]
+   },
+   {
+    "key": "flight",
+    "path": "assets/atlas/flight.png",
+    "size": [
+     640,
+     540
+    ],
+    "grid": [
+     2,
+     3
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 4,
+      "rect": [
+       0,
+       360,
+       320,
+       180
+      ],
+      "occupied": [
+       3,
+       0,
+       317,
+       180
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "story state until continue",
+  "notes": "Story tiles inset 12px. Recombined art and foreground props, no baked text."
+ },
+ {
+  "id": "P117",
+  "name": "Epílogo — 03 / O verdadeiro Noel",
+  "catalogPath": "assets/images/story/epilogue-true-noel.png",
+  "catalogSize": [
+   1280,
+   720
+  ],
+  "catalogPivot": "(0,0) px.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "story(",
+  "regions": [
+   {
+    "key": "story",
+    "path": "assets/atlas/story.png",
+    "size": [
+     1260,
+     1260
+    ],
+    "grid": [
+     3,
+     3
+    ],
+    "alpha": false,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 8,
+      "rect": [
+       840,
+       840,
+       420,
+       420
+      ],
+      "occupied": [
+       0,
+       0,
+       420,
+       420
+      ]
+     }
+    ]
+   },
+   {
+    "key": "true-noel",
+    "path": "assets/images/characters/true-noel.png",
+    "size": [
+     384,
+     512
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       384,
+       512
+      ],
+      "occupied": [
+       93,
+       67,
+       332,
+       480
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "story state until continue",
+  "notes": "Story tiles inset 12px. Recombined art and foreground props, no baked text."
+ },
+ {
+  "id": "P118",
+  "name": "Epílogo — interlúdio 1 / A vila descobre",
+  "catalogPath": "assets/images/story/epilogue-act1.png",
+  "catalogSize": [
+   1280,
+   720
+  ],
+  "catalogPivot": "(0,0) px.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "story(",
+  "regions": [
+   {
+    "key": "story",
+    "path": "assets/atlas/story.png",
+    "size": [
+     1260,
+     1260
+    ],
+    "grid": [
+     3,
+     3
+    ],
+    "alpha": false,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       420,
+       420
+      ],
+      "occupied": [
+       0,
+       0,
+       420,
+       420
+      ]
+     }
+    ]
+   },
+   {
+    "key": "true-noel",
+    "path": "assets/images/characters/true-noel.png",
+    "size": [
+     384,
+     512
+    ],
+    "grid": [
+     1,
+     1
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       384,
+       512
+      ],
+      "occupied": [
+       93,
+       67,
+       332,
+       480
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "story state until continue",
+  "notes": "Story tiles inset 12px. Recombined art and foreground props, no baked text."
+ },
+ {
+  "id": "P119",
+  "name": "Epílogo — interlúdio 2 / O monstro",
+  "catalogPath": "assets/images/story/epilogue-act2.png",
+  "catalogSize": [
+   1280,
+   720
+  ],
+  "catalogPivot": "(0,0) px.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "story(",
+  "regions": [
+   {
+    "key": "story",
+    "path": "assets/atlas/story.png",
+    "size": [
+     1260,
+     1260
+    ],
+    "grid": [
+     3,
+     3
+    ],
+    "alpha": false,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 7,
+      "rect": [
+       420,
+       840,
+       420,
+       420
+      ],
+      "occupied": [
+       0,
+       0,
+       420,
+       420
+      ]
+     }
+    ]
+   },
+   {
+    "key": "items",
+    "path": "assets/atlas/items.png",
+    "size": [
+     640,
+     640
+    ],
+    "grid": [
+     4,
+     4
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 5,
+      "rect": [
+       160,
+       160,
+       160,
+       160
+      ],
+      "occupied": [
+       0,
+       1,
+       160,
+       158
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "story state until continue",
+  "notes": "Story tiles inset 12px. Recombined art and foreground props, no baked text."
+ },
+ {
+  "id": "P120",
+  "name": "Epílogo — interlúdio 3 / A magia resiste",
+  "catalogPath": "assets/images/story/epilogue-act3.png",
+  "catalogSize": [
+   1280,
+   720
+  ],
+  "catalogPivot": "(0,0) px.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "story(",
+  "regions": [
+   {
+    "key": "story",
+    "path": "assets/atlas/story.png",
+    "size": [
+     1260,
+     1260
+    ],
+    "grid": [
+     3,
+     3
+    ],
+    "alpha": false,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 8,
+      "rect": [
+       840,
+       840,
+       420,
+       420
+      ],
+      "occupied": [
+       0,
+       0,
+       420,
+       420
+      ]
+     }
+    ]
+   },
+   {
+    "key": "items",
+    "path": "assets/atlas/items.png",
+    "size": [
+     640,
+     640
+    ],
+    "grid": [
+     4,
+     4
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 12,
+      "rect": [
+       0,
+       480,
+       160,
+       160
+      ],
+      "occupied": [
+       0,
+       0,
+       160,
+       160
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "story state until continue",
+  "notes": "Story tiles inset 12px. Recombined art and foreground props, no baked text."
+ },
+ {
+  "id": "P121",
+  "name": "Epílogo — interlúdio 4 / Última badalada",
+  "catalogPath": "assets/images/story/epilogue-act4.png",
+  "catalogSize": [
+   1280,
+   720
+  ],
+  "catalogPivot": "(0,0) px.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "story(",
+  "regions": [
+   {
+    "key": "story",
+    "path": "assets/atlas/story.png",
+    "size": [
+     1260,
+     1260
+    ],
+    "grid": [
+     3,
+     3
+    ],
+    "alpha": false,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 6,
+      "rect": [
+       0,
+       840,
+       420,
+       420
+      ],
+      "occupied": [
+       0,
+       0,
+       420,
+       420
+      ]
+     }
+    ]
+   },
+   {
+    "key": "items",
+    "path": "assets/atlas/items.png",
+    "size": [
+     640,
+     640
+    ],
+    "grid": [
+     4,
+     4
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 3,
+      "rect": [
+       480,
+       0,
+       160,
+       160
+      ],
+      "occupied": [
+       4,
+       0,
+       155,
+       160
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "story state until continue",
+  "notes": "Story tiles inset 12px. Recombined art and foreground props, no baked text."
+ },
+ {
+  "id": "P122",
+  "name": "Epílogo — vitória final / Natal salvo",
+  "catalogPath": "assets/images/story/epilogue-victory.png",
+  "catalogSize": [
+   1280,
+   720
+  ],
+  "catalogPivot": "(0,0) px.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "story(",
+  "regions": [
+   {
+    "key": "story",
+    "path": "assets/atlas/story.png",
+    "size": [
+     1260,
+     1260
+    ],
+    "grid": [
+     3,
+     3
+    ],
+    "alpha": false,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 8,
+      "rect": [
+       840,
+       840,
+       420,
+       420
+      ],
+      "occupied": [
+       0,
+       0,
+       420,
+       420
+      ]
+     }
+    ]
+   },
+   {
+    "key": "monster",
+    "path": "assets/atlas/monster.png",
+    "size": [
+     768,
+     512
+    ],
+    "grid": [
+     4,
+     2
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 7,
+      "rect": [
+       576,
+       256,
+       192,
+       256
+      ],
+      "occupied": [
+       10,
+       0,
+       181,
+       256
+      ]
+     }
+    ]
+   },
+   {
+    "key": "flight",
+    "path": "assets/atlas/flight.png",
+    "size": [
+     640,
+     540
+    ],
+    "grid": [
+     2,
+     3
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 0,
+      "rect": [
+       0,
+       0,
+       320,
+       180
+      ],
+      "occupied": [
+       0,
+       5,
+       320,
+       175
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "story state until continue",
+  "notes": "Story tiles inset 12px. Recombined art and foreground props, no baked text."
+ },
+ {
+  "id": "P123",
+  "name": "Epílogo — derrota / Natal em perigo",
+  "catalogPath": "assets/images/story/epilogue-defeat.png",
+  "catalogSize": [
+   1280,
+   720
+  ],
+  "catalogPivot": "(0,0) px.",
+  "representation": "hybrid",
+  "source": "src/views/hd.js",
+  "symbol": "story(",
+  "regions": [
+   {
+    "key": "story",
+    "path": "assets/atlas/story.png",
+    "size": [
+     1260,
+     1260
+    ],
+    "grid": [
+     3,
+     3
+    ],
+    "alpha": false,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 6,
+      "rect": [
+       0,
+       840,
+       420,
+       420
+      ],
+      "occupied": [
+       0,
+       0,
+       420,
+       420
+      ]
+     }
+    ]
+   },
+   {
+    "key": "items",
+    "path": "assets/atlas/items.png",
+    "size": [
+     640,
+     640
+    ],
+    "grid": [
+     4,
+     4
+    ],
+    "alpha": true,
+    "pivot": [
+     0.5,
+     0.5
+    ],
+    "frames": [
+     {
+      "index": 2,
+      "rect": [
+       320,
+       0,
+       160,
+       160
+      ],
+      "occupied": [
+       5,
+       0,
+       155,
+       160
+      ]
+     }
+    ]
+   }
+  ],
+  "timing": "story state until continue",
+  "notes": "Story tiles inset 12px. Recombined art and foreground props, no baked text."
+ }
+]

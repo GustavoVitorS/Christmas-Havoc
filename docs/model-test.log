@@ -1,0 +1,54 @@
+
+> christmas-havoc@0.8.0 test
+> node --test tests/*.test.js
+
+✔ 60Hz display / 30fps cap (0.96422ms)
+✔ 60Hz display / 45fps cap (0.226861ms)
+✔ 60Hz display / 60fps cap (0.259189ms)
+✔ 120Hz display / 30fps cap (0.149365ms)
+✔ 120Hz display / 45fps cap (0.560833ms)
+✔ 120Hz display / 60fps cap (0.753343ms)
+✔ 144Hz display / 30fps cap (0.090887ms)
+✔ 144Hz display / 45fps cap (0.066901ms)
+✔ 144Hz display / 60fps cap (0.103275ms)
+✔ idle redraw only on invalidation; background suspends (0.214592ms)
+Campaign {"phase":"victory","defeats":25,"deliveries":0,"buffs":412,"broken":83,"blocked":63,"evades":45,"knockouts":0,"ticks":10327}
+✔ difficulty increases every return; final peak (0.82527ms)
+✔ tutorial complete with real dodge and reload (1.420426ms)
+✔ deliveries proceed during hit and retaliation; subsequent hits work (0.71803ms)
+✔ attacks occur without hits (0.92485ms)
+✔ multi volleys and gift bursts (0.542656ms)
+✔ movement persists and clamps (0.450927ms)
+✔ every damage produces drops; later hits produce more and respect cap (1.533416ms)
+✔ shoot orb to activate; refresh duration, different buffs stack (0.274463ms)
+✔ damage scales then expires, armor reduces impact (0.305419ms)
+✔ infinite ammo cancels reload and expires (0.339119ms)
+✔ frost damage over time, no double counting shots (0.406771ms)
+✔ hostile package only destructible with breaker (0.2857ms)
+✔ shield blocks damage, dodge avoids, actual hit costs heart (0.24585ms)
+✔ twenty-fifth delivery beats final victory (0.054341ms)
+✔ ten hearts lost ends either chapter, no respawn; restart clears attempt (0.102043ms)
+✔ all seven buffs expire on simulation clock, paused interlude freezes (2.482803ms)
+✔ complete campaign with deterministic adaptive bot (27.188236ms)
+✔ all launchers hold twelve rounds and complete faster reloads (0.338469ms)
+✔ five reachable chimneys and twenty-five deliveries to lose (0.195183ms)
+✔ all chimney indices selected by spawn clock, including final burst wrap (0.257647ms)
+✔ ten hearts on fresh run and after reset (0.055334ms)
+✔ epilogue uses identical rules and can be completed (15.870301ms)
+✔ epilogue loses at delivery 25 (0.176045ms)
+✔ launcher choice remains through tutorial and new run (0.085429ms)
+✔ power tier milestones and growing lifetimes, strengths, variety (0.078378ms)
+✔ purification requires active buff and marked chimney; removes only delivered gifts, once (0.532411ms)
+✔ purification never makes counter negative, no target when no gifts delivered (0.072369ms)
+✔ brake requires marked reindeer and stops patrol/queued deliveries, but not hostile attacks or gifts already airborne (0.277407ms)
+✔ damage over time also creates drops, timers and charges freeze on interlude (0.389696ms)
+✔ brake recovery prevents permanent lock, and charge stays available (0.171699ms)
+✔ local progress unlock and separate records survive reload; legacy completed record unlocks (0.599341ms)
+ℹ tests 41
+ℹ suites 0
+ℹ pass 41
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 126.559875

@@ -1,0 +1,25 @@
+# Christmas Havoc v0.8 • Release validation
+
+24/12/2026 • Linux x86-64, Node 24.24, Python Playwright, Chromium 143.0.7499.0 headless. All measurements below describe this environment only. An incomplete system Chromium installation and a crashing 133 build were replaced with a temporary 143 test binary outside the project. Set CHROMIUM to your local browser executable if needed.
+
+## Regression and campaigns
+
+- `npm test` passed 41/41 before and after. See model-test.log. Tests cover simulated clocks and hidden suspension, reload and weapon capacity, shield and damage, multishot volleys, respawns, progression, boss hits, timers, power milestones, purification, brakes, game over and persisted records.
+- `node tests/balance-sim.js` produced the same ten JSON lines as v0.7, checked by byte comparison. All ten simulated runs won, five per chapter. See balance-sim.jsonl. These are automated players, not estimates of human success rates.
+- `python3 tests/parity.py /path/to/Christmas-Havoc-v0.7` compared 660 steps per chapter for seed 497 with a common firing, reloading and dodging script. All 1,320 snapshots and event lists agreed across v0.7, Pure and HD. Draws were sampled during the comparison.
+- `python3 tests/campaign.py` ran the existing heuristic player in Chromium with both renderers and sampled drawing every 12 ticks. Seeds 1 and 2 each cleared 25 encounters in both graphics modes. Results matched across renderers. See campaign.log.
+- `python3 tests/browser.py` passed six HTTP subpath cases with no page errors. Real clicks and taps exercised the orb, reload, chimney and reindeer targets, frozen pause, capped resolution, performance selector, menu animation, chapter unlock and retry. The original assertions are retained. The test bridge requires a flag injected before startup. No bridge is installed for ordinary URLs.
+
+## Display, controls and packaging
+
+- `python3 tests/release.py /path/to/extracted/web` ran on file URLs in offline mode. Verified default HD, switching and restoration, fresh save lock, keyboard movement, shooting, audio context activation, reload, blur pause, both loss reasons and reset in each chapter, chapter persistence, portrait input rejection and rotation. No logged request failures, console errors or page errors. State injection set up late waves, all buffs, interludes and endings for capture. The hero and villain poses use real renderer states. The 50 JPG files in evidence are browser captures, not packaged game art.
+- Viewports included 360×800, 390×844, 800×360, 844×390, 1024×768, 1280×720, 1366×768, 1920×1080, 2560×1080 and 3440×1440. DPR 2 was exercised at 360×800 and 800×360. Other runs used DPR 1. Visual review led to fixes for portrait panels, weapon clipping, moon proportions, reload placement and end-screen actions. The full field remains visible in portrait. Landscape gives larger aiming surfaces.
+- `python3 tests/audit.py` checks 123 unique catalog IDs, 36 PNGs and 128 referenced cells, sizes, alpha, bounds, pivots, divisibility and source symbols. The map contains 30 supplied, 26 direct atlas entries, 42 hybrid compositions and 25 runtime entries. Six new atlases carry the shared artwork. Frame rectangles use x,y,width,height and occupied boxes use left,top,right,bottom. Procedural and CSS states use scalable geometry. Catalog paths document requested names. Runtime paths are in regions. The static audit does not score animation quality or prove each frame was seen by a human.
+- `python3 tests/distribution.py /path/to/extracted/web /path/to/extracted/complete` opens fresh contexts without test hooks, offline and in an HTTP subdirectory and iframe with reduced motion. It starts the tutorial, fires, pauses and resumes. The web archive passed all three launch paths. The package builder checks ZIP CRC and root entry. The distribution bundle contains the manifest. The source ZIP additionally contains editable modules and test evidence.
+- No gameplay balance changes. One input correction ignores decorative space above and below the portrait arena. The original per-shot control remains subject to cooldown. The menus and chapter art use shared tiles. The impostor uses shared poses and tick-driven transitions. The reload hand and rotating launcher are separate layers.
+
+## Measurements and limits
+
+In the offline test, each 1.5 s draw-counter sample at 1280×720 produced approximately 30.0, 45.3 and 60.0 FPS, equivalent to mean draw intervals of 33.3, 22.1 and 16.7 ms. These were light gameplay samples with spawning delayed. The 2 s HTTP comparison returned about 30 FPS for the original and both new renderers with a 1280×720 backing buffer and two DOM canvases. The browser's rounded heap counter did not distinguish modes. GPU memory, thermals, battery, sustained frame times and worst-case hardware performance were not measured. See offline.log and parity.log.
+
+The tested Chromium paths passed. Real phone hardware, Firefox, Safari, hosted itch.io and GitHub Pages sessions, host fullscreen policies and audible mix quality remain unverified. No public deployment was performed.
