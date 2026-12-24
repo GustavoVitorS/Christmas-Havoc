@@ -1239,6 +1239,8 @@
       };
     }
     function drawBossHealth(c, s) {
+      // No celular o HP fica fixo no HUD, fora da trajetória do trenó.
+      if (c.canvas.touchLayout) return;
       if (!['play', 'tutorial'].includes(s.phase)) return;
       let n = s.santa,
         d = difficulty(s.defeats),
@@ -1406,7 +1408,7 @@
       const x = s.player.x,
         rs = attacks(s),
         locked = rs.filter((r) => r.targetX != null),
-        y = 620;
+        y = o.touch ? 510 : 620;
       rr(c, 145, y - 7, 990, 14, 7, '#101738bc', '#c6d8fa88', 1);
       for (let r of rs) {
         let a = reactionPosition(s, r),
@@ -1465,7 +1467,7 @@
         ],
         shield || (locked.length && !unsafe) ? '#8ff6c7' : '#fff0ac',
       );
-      if (s.feedback) {
+      if (s.feedback && !o.touch) {
         let bad = s.feedback.kind === 'damage',
           fx = Math.max(185, Math.min(1095, s.feedback.x));
         rr(c, fx - 145, 520, 290, 36, 10, '#101537eb', bad ? '#ff697d' : '#8ff6c7', 2);
@@ -3114,6 +3116,7 @@
   modules["src/views/ui.js"] = (() => {
     const {
       ACTS,
+      difficulty,
       WEAPONS,
       TUTORIAL,
       BUFFS,
@@ -3132,6 +3135,7 @@
           [
             'hearts',
             'bossname',
+            'boss-health',
             'noel',
             'act',
             'deliveries',
@@ -3144,6 +3148,13 @@
           ].map((id) => [id, document.getElementById(id)]),
         );
         this.prev = {};
+      }
+      setTouchLayout(touch) {
+        this.mobile = touch;
+        if (touch) {
+          this.el.hearts.after(this.el.ammo.closest('.ammo'));
+          this.touch.querySelector('.directions').after(this.el.status);
+        }
       }
       show(html, kind = '') {
         this.overlay.className = 'overlay ' + kind;
@@ -3167,6 +3178,18 @@
           '♥'.repeat(Math.max(0, s.hearts)) +
             '♡'.repeat(Math.max(0, MAX_HEARTS - Math.max(0, s.hearts))),
         );
+        if (this.mobile) {
+          const hp = s.santa.hp;
+          const armor = Math.round(100 * difficulty(s.defeats).armor);
+          this.set(
+            'boss-health',
+            Math.ceil(hp * 10) / 10 +
+              '/' +
+              s.santa.max +
+              ' HP' +
+              (armor ? ' · ' + armor + '% ARM' : ''),
+          );
+        }
         this.set('noel', String(s.defeats).padStart(2, '0') + '/25');
         this.set(
           'act',
@@ -3185,7 +3208,14 @@
         }
         let w = WEAPONS[s.weapon];
         this.set('ammo', s.buffs.ammo ? '∞ / ' + w.capacity : `${s.ammo}/${w.capacity}`);
-        this.set('weapon', w.name + (s.reload ? ' • recarregando' : ' • R'));
+        this.set(
+          'weapon',
+          this.mobile
+            ? s.reload
+              ? 'Recarga'
+              : w.name
+            : w.name + (s.reload ? ' • recarregando' : ' • R'),
+        );
         let progress = s.reload
           ? Math.round(100 * (1 - s.reload / Math.ceil(w.reload * 60))) + '%'
           : '0%';
@@ -3239,6 +3269,22 @@
           this.prev.buffs = buffs;
           this.el.buffs.innerHTML = buffs;
         }
+        if (this.mobile) {
+          if (s.phase === 'tutorial' && !s.feedback && !rs.length) {
+            status =
+              [
+                'Toque no presente',
+                'Acerte Noel • segure MIRA para atirar',
+                'Use as setas para sair da faixa',
+                'Toque em ↻ para recarregar',
+              ][s.tutorial] || status;
+          }
+          status = status
+            .replace('← A: SAIA DAS FAIXAS', '← DESVIE')
+            .replace('D: SAIA DAS FAIXAS →', 'DESVIE →')
+            .replace('SEM CARGA • R PARA RECARREGAR', 'RECARREGUE ↻');
+          this.el.status.classList.toggle('hurt', s.feedback?.kind === 'damage' && !rs.length);
+        }
         this.set('status', status);
       }
     }
@@ -3248,16 +3294,103 @@
     return { UI, button, panel };
   })();
 
+  // src/controllers/aim-pad.js
+  modules["src/controllers/aim-pad.js"] = (() => {
+    const { worldPoint } = modules["src/services/display.js"];
+
+    // O polegar trabalha perto da borda direita. O cursor mantém sua posição entre gestos.
+    function dragAim(aim, previous, current) {
+      const clamp = (value, limit) => Math.min(limit, Math.max(0, value));
+      return {
+        x: clamp(aim.x + (current.x - previous.x) * 3.4, 1280),
+        y: clamp(aim.y + (current.y - previous.y) * 3.2, 720),
+      };
+    }
+
+    class AimPad {
+      constructor(button, canvas, send, state, canStart) {
+        this.button = button;
+        this.send = send;
+        this.gesture = null;
+        const update = (event) => {
+          const g = this.gesture;
+          if (!g || event.pointerId !== g.id) return;
+          const next = worldPoint(canvas, event);
+          g.aim = dragAim(g.aim, g.last, next);
+          g.last = next;
+          send({ type: 'aim', ...g.aim });
+        };
+        button.addEventListener('pointerdown', (event) => {
+          event.preventDefault();
+          if (!canStart() || this.gesture || event.button !== 0) return;
+          this.gesture = {
+            id: event.pointerId,
+            aim: { ...state().aim },
+            last: worldPoint(canvas, event),
+            ticks: 0,
+            fired: false,
+          };
+          button.setPointerCapture(event.pointerId);
+          button.classList.add('tracking');
+        });
+        button.addEventListener('pointermove', update);
+        button.addEventListener('pointerup', (event) => {
+          const g = this.gesture;
+          if (!g || g.id !== event.pointerId) return;
+          update(event);
+          if (!g.fired && canStart()) send({ type: 'fire', ...g.aim });
+          this.cancel();
+        });
+        for (const type of ['pointercancel', 'lostpointercapture']) {
+          button.addEventListener(type, (event) => {
+            if (this.gesture?.id === event.pointerId) this.cancel();
+          });
+        }
+        button.addEventListener('click', (event) => {
+          if (event.detail === 0 && canStart() && !this.gesture)
+            send({ type: 'fire', ...state().aim });
+        });
+      }
+
+      // Os primeiros 15 ticks permitem ajustar a mira sem gastar uma bala.
+      // O relógio e os limites de cadência vêm do modelo, sem timers paralelos.
+      step(s) {
+        const g = this.gesture;
+        if (!g || ++g.ticks < 16 || s.cooldown > 1 || s.reload) return;
+        this.send({ type: 'fire', ...g.aim });
+        g.fired = true;
+        this.button.classList.add('firing');
+      }
+
+      cancel() {
+        const id = this.gesture?.id;
+        this.gesture = null;
+        this.button.classList.remove('tracking', 'firing');
+        if (id !== undefined && this.button.hasPointerCapture(id))
+          this.button.releasePointerCapture(id);
+      }
+    }
+    return { dragAim, AimPad };
+  })();
+
   // src/controllers/input.js
   modules["src/controllers/input.js"] = (() => {
+    const { AimPad } = modules["src/controllers/aim-pad.js"];
     const { worldPoint } = modules["src/services/display.js"];
     class Input {
-      constructor(canvas, send, active, pause, unlock) {
+      constructor(canvas, send, active, pause, unlock, state) {
         this.canvas = canvas;
         this.send = send;
         this.active = active;
         this.pointers = new Map();
         this.held = new Map();
+        this.pad = new AimPad(
+          document.querySelector('#aim-pad'),
+          canvas,
+          send,
+          state,
+          () => active() && this.pointers.size === 0,
+        );
         const coord = (e) => worldPoint(canvas, e);
         // Cada dedo mantém sua própria ação. Soltar a mira não solta a seta.
         const movement = () => {
@@ -3273,7 +3406,7 @@
           if (this.held.delete(id)) movement();
         };
         canvas.addEventListener('pointerdown', (e) => {
-          if (!active() || e.button > 0) return;
+          if (!active() || this.pad.gesture || this.pointers.size || e.button > 0) return;
           e.preventDefault();
           unlock();
           let p = coord(e);
@@ -3289,7 +3422,7 @@
           send({ type: 'aim', ...p });
         });
         canvas.addEventListener('pointermove', (e) => {
-          if (!active()) return;
+          if (!active() || this.pad.gesture) return;
           let p = this.pointers.get(e.pointerId);
           if (e.pointerType !== 'mouse' && !p) return;
           const at = coord(e);
@@ -3355,6 +3488,7 @@
         }
       }
       clear() {
+        this.pad.cancel();
         for (let id of this.pointers.keys()) {
           try {
             this.canvas.releasePointerCapture(id);
@@ -3687,6 +3821,8 @@
       epoch = 0,
       preferred = prefs.visual,
       backgroundKey = '';
+    canvas.touchLayout = isTouch;
+    ui.setTouchLayout(isTouch);
     const music = new Music(audio, prefs.music);
     if (matchMedia('(prefers-reduced-motion:reduce)').matches) prefs.reduced = true;
     audio.volume = prefs.volume;
@@ -3699,6 +3835,7 @@
       active,
       togglePause,
       () => audio.unlock(),
+      () => game.state,
     );
     // A troca de tela limpa entradas antigas sem avançar o relógio da partida.
     function setScreen(name) {
@@ -3767,7 +3904,7 @@
               ${button('play', '▶ Jogar', 'primary')}${button('help', 'Como jogar')}${button('settings', 'Configurações')}${button('credits', 'Créditos')}
             </div>
             <div class="foot">
-              ${settingsError ? 'HD indisponível • ' : ''}v0.8.1 •
+              ${settingsError ? 'HD indisponível • ' : ''}v0.8.2 •
               ${renderer === pure ? 'Código puro' : 'Pixel Art HD'} · Recorde:
               ${prefs.record}/25${prefs.prologueWon ? ' · Epílogo desbloqueado' : ''}
             </div>`,
@@ -3962,9 +4099,10 @@
             </p>
             <p>
               <b>PC:</b> mouse para mirar e clicar, A/D ou ←/→ para mover lateralmente (segure para
-              continuar), R para recarregar, Esc para pausar.<br /><b>Celular:</b> toque para
-              disparar ou arraste para mirar e solte para atirar. Segure uma seta com o outro dedo
-              para se mover. Use ↻ para recarregar.
+              continuar), R para recarregar, Esc para pausar.<br /><b>Celular:</b> toque no alvo
+              para atirar. Para alcançar o lado esquerdo com o polegar direito, deslize sobre MIRA.
+              Solte para um tiro ou mantenha pressionado para repetir. Segure uma seta com o outro
+              dedo para desviar. Use ↻ para recarregar.
             </p>
             ${button('back', 'Voltar', 'primary')}`,
         ),
@@ -3983,7 +4121,7 @@
             </p>
             <p>
               Referências técnicas: Grand Theft Alliance e Jumping Game. Arte original em dois modos
-              gráficos • Edição de Natal v0.8.1.
+              gráficos • Edição de Natal v0.8.2.
             </p>
             ${button('back', 'Voltar', 'primary')}`,
         ),
@@ -4250,6 +4388,7 @@
     const loop = new Loop(
       () => {
         if (!active()) return;
+        input.pad.step(game.state);
         game.step();
         let s = game.state;
         for (let e of game.drain()) {
@@ -4353,6 +4492,7 @@
           reduced: prefs.reduced,
           effects: prefs.effects,
           performance: prefs.performance,
+          touch: isTouch,
           aim: screen === 'game',
           story: storyArt,
           scene: screen,

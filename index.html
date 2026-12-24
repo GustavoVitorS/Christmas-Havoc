@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#10153b" />
-    <title>Christmas Havoc — The Cursed Christmas v0.8.1 • Vigu Studio</title>
+    <title>Christmas Havoc — The Cursed Christmas v0.8.2 • Vigu Studio</title>
     <link rel="stylesheet" href="style.css" />
     <link rel="icon" href="assets/images/menu/favicon.png" />
   </head>
@@ -28,6 +28,7 @@
                 <span id="noel">00/25</span>
               </b>
               <small id="act"></small>
+              <small id="boss-health"></small>
             </div>
             <div class="plate deliveries">
               <b>
@@ -52,10 +53,16 @@
       </div>
       <!-- Os botões têm seus próprios ponteiros e podem ser usados enquanto outro dedo mira. -->
       <div id="touch" hidden>
-        <div>
+        <div class="directions">
           <button data-dodge="-1" aria-label="Esquivar esquerda">←</button>
           <button data-dodge="1" aria-label="Esquivar direita">→</button>
         </div>
+        <button id="aim-pad" aria-label="Arraste para mirar. Segure para atirar.">
+          <svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="8"/><path d="M12 0v7m0 10v7M0 12h7m10 0h7"/><circle cx="12" cy="12" r="1"/>
+          </svg>
+          <b>MIRA</b>
+        </button>
         <button id="touchreload" aria-label="Recarregar">
           ↻
           <span>Recarga</span>
